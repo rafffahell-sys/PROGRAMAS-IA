@@ -1,0 +1,411 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 11,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 11",
+    "urls": [
+      "https://www.giroditalia.it/en/tappe/stage-11-of-the-giro-ditalia-2026-porcari-paper-district-chiavari/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/11/",
+      "https://www.giroditalia.it/en/news/narvaez-bags-a-hat-trick-in-chiavari/",
+      "https://www.procyclingstats.com/race/giro-d-italia/2026/stage-11",
+      "https://www.italpress.com/giro-ditalia-risultati-classifiche-undicesima-tappa-vince-narvaez/"
+    ],
+    "coletadoEm": "2026-11-30T23:05:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "O site oficial não publica em /en/classifiche/di-tappa/11/ a GC acumulada, nem a Ciclamino, a Azzurra ou a Bianca acumuladas (há ordem de chegada, pontos do dia, GPM do dia, sprint intermediário, Red Bull KM, combatividade, fuga, Super Team do dia e salita cronometrata; não há aba de ritirati). O top 10 da GC foi montado com a Italpress (tempo do líder e intervalos do top 10), a notícia oficial da etapa (top 3 da GC, sem o tempo do líder), a notícia oficial em francês (o pelotão a +3:24 e HARPER da 17ª para a 10ª posição como única mudança relevante da GC) e o PCS na URL específica da etapa 11, cruzado com os tempos oficiais da etapa e conferido por aritmética a partir da etapa 10 (EULALIO 44:17:41; VINGEGAARD +0:27; ARENSMAN +1:57; GALL +2:24; O'CONNOR +2:48; HINDLEY +3:06; STORER +3:28; GEE +3:34; PELLIZZARI +3:36; HARPER +4:09). A aba overall e o seletor Roma–Roma da página de classifiche não foram usados.",
+      "Aritmética da GC a partir da etapa 10 (tempo após a etapa 10 + tempo oficial da etapa 11; os nove primeiros da GC após a etapa 10 chegaram no mesmo grupo, a 4:37:07 / +3:24, sem abbuono na coluna oficial e sem penalidades de tempo no top 10). EULALIO 39:40:34 + 4:37:07 = 44:17:41. VINGEGAARD 39:41:01 + 4:37:07 = 44:18:08 (+0:27). ARENSMAN 39:42:31 + 4:37:07 = 44:19:38 (+1:57). GALL 39:42:58 + 4:37:07 = 44:20:05 (+2:24). O'CONNOR 39:43:22 + 4:37:07 = 44:20:29 (+2:48). HINDLEY 39:43:40 + 4:37:07 = 44:20:47 (+3:06). STORER 39:44:02 + 4:37:07 = 44:21:09 (+3:28). GEE 39:44:08 + 4:37:07 = 44:21:15 (+3:34). PELLIZZARI 39:44:10 + 4:37:07 = 44:21:17 (+3:36). HARPER: o tempo após a etapa 10 não estava no top 10 gravado; foi obtido por retrocálculo a partir do oficial após a etapa 11 (44:17:41 + 4:09 = 44:21:50; menos 4:33:54 = 39:47:56, +7:22 após a etapa 10) e fecha 39:47:56 + 4:33:54 = 44:21:50 (+4:09), sem abbuono de sprint intermediário. BELOKI 39:44:50 + 4:37:07 = 44:21:57 (+4:16) e saiu do top 10.",
+      "BELOKI, 10º na GC após a etapa 10 (+4:16, 39:44:50), chegou em 37º a 4:37:07 (+3:24), no mesmo tempo do grupo dos líderes, e caiu para 11º (44:21:57, +4:16), mantendo-se 3º da Bianca. HARPER, 4º na etapa a 4:33:54 (+0:11), entrou em 10º (+4:09); a notícia oficial em francês e o PCS registram que era 17º após a etapa 10 e que essa foi a única mudança relevante da GC. Os lugares 1 a 9 permaneceram inalterados. A Italpress escreveu que o grupo dos melhores chegou com 3'20\"; o oficial da ordem de chegada, a notícia oficial em francês e o PCS registram +3:24 (4:37:07).",
+      "A página oficial da etapa 11 mostra Rosa EULALIO, Ciclamino MAGNIER, Azzurra VINGEGAARD e Bianca EULALIO. Como EULALIO lidera Rosa e Bianca, quemVeste da Bianca ficou null e fonteNaoDistingue true, como nas etapas 5 a 10. Nas outras três, quemVeste = líder.",
+      "Distância: o cabeçalho oficial da página da etapa (195 km), a notícia oficial (195 km em 4h33'43\", média 42,744 km/h), a classifica, o perfil oficial (termina em 195,0 km) e a cronotabela oficial (km 195, D = 2850 m) coincidem. A média 42,744 km/h é a oficial da notícia; o cálculo 195 km em 4:33:43 (16.423 s) dá 42,7455… km/h. mediaKmH gravado 42,74, arredondado do oficial 42,744. O PCS, na URL específica da etapa 11, publica 4:33:43 e 195 km, alinhado ao oficial nos intervalos do top 10.",
+      "Desnível oficial: 2.850 m (Altitude Gain 2850m no cabeçalho e D = 2850 m na cronotabela). Gravado o oficial.",
+      "Não há série oficial {xKm, elevM}; pontos ficou vazio. Imagem oficial de altimetria (aba profile, .js-tab-info-altrimetria, alt=\"Altimetria/Profile tappa 11 Giro d'Italia 2026\", JPEG 1280×852, 345.516 bytes, sha256 c66388e26b56534017b0ed3bc4fe6949a5138d33a563067fcf385ffa3f93b8a9) conferida visualmente (Porcari (Paper District) 0,0 / 12 m → Chiavari 195,0 / 4 m; sprint Luni km 68,0, 15 m; GPM Passo del Termine km 115,9, 548 m, 3ª cat.; GPM Colle di Guaitarola km 135,7, 619 m, 2ª cat., 9,9 km a 6,2%, máximo 11%; GPM Colla dei Scioli km 167,1, 406 m, 3ª cat.; Red Bull KM km 182,4, 334 m, Cogorno). A classifica oficial arredonda os GPM para km 115, 135 e 167 e não informa o km do Red Bull KM. O PCS usa os mesmos km do perfil (68 / 115,9 / 135,7 / 167,1 / 182,4). Planimetria separada em wOLKgBsUCcOOywMyZceP_150426-085444.jpg (não usada).",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:14 a NARVAEZ, 0:12 a MAS, 0:06 a ULISSI e “-” nos demais classificados. Esses totais fecham com a bonificação de chegada 10-6-4 mais a do Red Bull KM 6-4-2 (MAS, NARVAEZ, ULISSI no Red Bull; pontuação oficial do Red Bull 15-8-5-3-1, também com HARPER e VLASOV). O sprint intermediário de Luni tem só pontuação da Ciclamino (12-8-5-3-1); BAIS, LEKNESSUND e HARPER aparecem com “-” na coluna de abbuono, e a aritmética da GC de HARPER fecha sem 1 s de bonificação nesse sprint. Ninguém do top 10 da GC recebeu abbuono.",
+      "Tipo gravado como ondulada: tappa oficialmente muito movimentada/exigente sobretudo na segunda parte, com três GPM e o Red Bull KM, mas chegada plana em Chiavari (reta final de 400 m, 8 m de largura), não em alto de porto, no mesmo critério das etapas 2 a 5 e 8. Texto técnico oficial: 'Very demanding stage, especially in the second part.' PCS: sprint a deux, profile score 177.",
+      "Abandonos oficiais da etapa 11: 4 (Withdrawn: 4 no cabeçalho da página da etapa; a classifica /en/classifiche/di-tappa/11/ não tem aba de ritirati). Partentes: 167, coerente com os 167 classificados da etapa 10 e com 163 classificados na ordem oficial desta etapa (167 − 4 = 163). O PCS distingue 3 DNF (BALLERINI, cuja queda é confirmada pela notícia oficial; PLANCKAERT, 5º no sprint de Luni e depois não classificado; TJØTTA Martin) e 1 OTL (BLIKRA Erlend, +37:06). O oficial agrupa os quatro como withdrawn. Não há DNS.",
+      "Ciclamino após a etapa 11: MAGNIER 130 (chegou em 98º a 4:57:32 / +23:49 e não pontuou), NARVAEZ 111 (86 + 25 do dia), MILAN 76, TAROZZI 48 e SILVA Guillermo Thomas 45. BALLERINI, 4º com 70 pontos após a etapa 10, não aparece na classificação de pontos do PCS depois do abandono; TAROZZI e SILVA subiram uma posição. Italpress confirma o top 3 (130 / 111 / 76). O oficial não publica a Ciclamino acumulada. A escala oficial de chegada foi 25-18-12-8-6-5-4-3-2-1, somada ao intermediário 12-8-5-3-1, e fecha com os pontos do dia da aba CLPUN (NARVAEZ 25, MAS 18, ULISSI 15, HARPER 13, BAIS 12, LEKNESSUND 8, VLASOV 6, SCARONI 5, CRESCIOLI 4, GUALDI 3, BARGUIL 2, RACCAGNI NOVIERO 1).",
+      "Azzurra após a etapa 11: VINGEGAARD 111, SEVILLA 60 e GALL 48 seguem inalterados (não pontuaram). BAIS entrou em 4º com 30 pontos (27 no dia: 9 no Passo del Termine e 18 no Colle di Guaitarola; o PCS indica que tinha 3 antes). RUBIO caiu para 5º, com 22. Italpress confirma o top 3. O oficial não publica a Azzurra acumulada. Escalas oficiais do dia: Passo del Termine 9-4-2-1 (3ª cat.), Colle di Guaitarola 18-8-6-4-2-1 (2ª cat.), Colla dei Scioli 9-4-2-1 (3ª cat.).",
+      "Bianca: EULALIO 44:17:41, PELLIZZARI +3:36 (39:44:10 + 4:37:07 = 44:21:17), BELOKI +4:16 (39:44:50 + 4:37:07 = 44:21:57), RONDEL +4:45 (39:45:19 + 4:37:07 = 44:22:26), PIGANZOLI +5:27 (39:46:01 + 4:37:07 = 44:23:08). Os cinco chegaram no grupo a +3:24, sem abbuono; a ordem e os intervalos não mudaram. Italpress confirma o top 3; o PCS, na URL específica da etapa 11, confirma o top 5.",
+      "Classificação de equipes: o oficial só publica o Super Team do dia (XDS ASTANA TEAM 13:45:57; PINARELLO-Q36.5 PRO CYCLING TEAM +2:11; RED BULL - BORA - HANSGROHE +2:11; TEAM POLTI VISITMALTA +3:07; NETCOMPANY INEOS +5:24). Não há classificação geral de equipes confiável no oficial após a etapa 11. equipes.top5 ficou null.",
+      "A notícia oficial relata o tris de NARVAEZ numa volata a dois com MAS, ULISSI em 3º a 11 s (13º pódio dele no Giro, 15 anos após o primeiro), a quinta vitória de NARVAEZ na Corsa Rosa (superando Carapaz como equatoriano com mais etapas) e a Rosa mantida por EULALIO, com o grupo reduzido a cerca de 30 no arrivo. A fuga consolidada, segundo a notícia oficial, teve 17 corredores depois de mais de 100 km de batalha (média acima de 50 km/h nas duas primeiras horas) e uma queda que tirou BALLERINI; no Red Bull KM de Cogorno restavam seis à frente, e MAS e NARVAEZ se isolaram. A Italpress fala em dez na frente e no grupo dos melhores a 3'20\"; o oficial da ordem de chegada, a notícia oficial em francês e o PCS registram +3:24. A notícia oficial em francês também confirma HARPER da 17ª para a 10ª posição como única mudança relevante da GC.",
+      "A URL e o corpo das notícias oficiais são de 2026; o <title> HTML traz o sufixo 'Giro d’Italia 2027', artefato do CMS, já visto no chrome de páginas oficiais. O array oficial lista NARVAEZ Jhonatan, EULALIO Afonso, RACCAGNI NOVIERO Andrea e GEE Derek; notícias usam Narváez, Eulálio e, no PCS, Gee-West. Foi gravada a grafia oficial, como nas etapas anteriores (incluindo SILVA Guillermo Thomas).",
+      "Penalidades da etapa 11 (PCS, página específica /stage-11/info/penalties-fines): multas por feeding irregular (“sticky bottle”) a MAGLI Filippo e ao diretor REVERBERI Roberto (Bardiani CSF 7 Saber, 200 e 500 CHF), a TEUTENBERG Tim Torn e ao diretor RAST Grégory (Lidl-Trek, 200 e 500 CHF) e ao diretor GUESDON Frédéric (Groupama-FDJ United, 500 CHF); cartão amarelo a CRESCIOLI Ludovico (Team Polti VisitMalta) por posição não conforme na bicicleta (art. 2.12.007 7.9); multa de 200 CHF a SCIANDRI Maximilian (Movistar Team) por não respeitar instruções (art. 2.12.007 8.1). Total 2.100 CHF. Sem penalidades de tempo no top 10 da GC. Não foram usadas coletâneas de júri de etapas posteriores.",
+      "A página oficial /en/classifiche/ e URLs com ?tappa= servem a classificação corrente; não foram usadas. A aba overall do site oficial também não foi usada. Não foram usados resultados de etapas posteriores nem a classificação final da prova.",
+      "Programa oficial da página da etapa: START OF GIRO D’ITALIA STAGE 12:20 e FINISH OF GIRO D’ITALIA 17:15; signing-in 11:05–12:35 (o fim do foglio firma, 12:35, fica depois da largada listada às 12:20). FINISH AREA (Corso Cristoforo Colombo) às 17:02. A cronotabela oficial marca Start Village às 12:20, km 0 às 12:30 e chegada prevista às 17:01 / 17:16 / 17:32 nas médias 43 / 41 / 39 km/h. A prévia oficial da véspera indicava partenza 12h35, km 0 12h45 e arrivo por volta das 17h02."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "NARVAEZ Jhonatan",
+        "equipe": "UAE Team Emirates XRG",
+        "tempo": "4:33:43",
+        "gap": "0:00",
+        "abbuono": "0:14"
+      },
+      {
+        "pos": 2,
+        "ciclista": "MAS Enric",
+        "equipe": "Movistar Team",
+        "tempo": "4:33:43",
+        "gap": "0:00",
+        "abbuono": "0:12"
+      },
+      {
+        "pos": 3,
+        "ciclista": "ULISSI Diego",
+        "equipe": "XDS Astana Team",
+        "tempo": "4:33:54",
+        "gap": "0:11",
+        "abbuono": "0:06"
+      },
+      {
+        "pos": 4,
+        "ciclista": "HARPER Chris",
+        "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+        "tempo": "4:33:54",
+        "gap": "0:11",
+        "abbuono": null
+      },
+      {
+        "pos": 5,
+        "ciclista": "VLASOV Aleksandr",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "4:33:54",
+        "gap": "0:11",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "SCARONI Christian",
+        "equipe": "XDS Astana Team",
+        "tempo": "4:34:56",
+        "gap": "1:13",
+        "abbuono": null
+      },
+      {
+        "pos": 7,
+        "ciclista": "CRESCIOLI Ludovico",
+        "equipe": "Team Polti VisitMalta",
+        "tempo": "4:34:58",
+        "gap": "1:15",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "GUALDI Simone",
+        "equipe": "Lotto Intermarché",
+        "tempo": "4:36:00",
+        "gap": "2:17",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "BARGUIL Warren",
+        "equipe": "Team Picnic PostNL",
+        "tempo": "4:36:02",
+        "gap": "2:19",
+        "abbuono": null
+      },
+      {
+        "pos": 10,
+        "ciclista": "RACCAGNI NOVIERO Andrea",
+        "equipe": "Soudal Quick-Step",
+        "tempo": "4:36:02",
+        "gap": "2:19",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "NARVAEZ Jhonatan",
+      "equipe": "UAE Team Emirates XRG",
+      "tempo": "4:33:43"
+    },
+    "mediaKmH": 42.74,
+    "abandonos": 4,
+    "partentes": 167
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "44:17:41",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "44:18:08",
+        "gap": "+0:27"
+      },
+      {
+        "pos": 3,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "44:19:38",
+        "gap": "+1:57"
+      },
+      {
+        "pos": 4,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "44:20:05",
+        "gap": "+2:24"
+      },
+      {
+        "pos": 5,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "44:20:29",
+        "gap": "+2:48"
+      },
+      {
+        "pos": 6,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "44:20:47",
+        "gap": "+3:06"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "44:21:09",
+        "gap": "+3:28"
+      },
+      {
+        "pos": 8,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "44:21:15",
+        "gap": "+3:34"
+      },
+      {
+        "pos": 9,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "44:21:17",
+        "gap": "+3:36"
+      },
+      {
+        "pos": 10,
+        "ciclista": "HARPER Chris",
+        "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+        "tempo": "44:21:50",
+        "gap": "+4:09"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "44:17:41",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "44:18:08",
+          "gap": "+0:27"
+        },
+        {
+          "pos": 3,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "44:19:38",
+          "gap": "+1:57"
+        },
+        {
+          "pos": 4,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "44:20:05",
+          "gap": "+2:24"
+        },
+        {
+          "pos": 5,
+          "ciclista": "O'CONNOR Ben",
+          "equipe": "Team Jayco Alula",
+          "tempo": "44:20:29",
+          "gap": "+2:48"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 130,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 111,
+          "diff": 19
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 76,
+          "diff": 54
+        },
+        {
+          "pos": 4,
+          "ciclista": "TAROZZI Manuele",
+          "equipe": "Bardiani CSF 7 Saber",
+          "pontos": 48,
+          "diff": 82
+        },
+        {
+          "pos": 5,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 45,
+          "diff": 85
+        }
+      ],
+      "lider": "MAGNIER Paul",
+      "quemVeste": "MAGNIER Paul",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 111,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "SEVILLA Diego Pablo",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 60,
+          "diff": 51
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 48,
+          "diff": 63
+        },
+        {
+          "pos": 4,
+          "ciclista": "BAIS Mattia",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 30,
+          "diff": 81
+        },
+        {
+          "pos": 5,
+          "ciclista": "RUBIO Einer",
+          "equipe": "Movistar Team",
+          "pontos": 22,
+          "diff": 89
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "44:17:41",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "44:21:17",
+          "gap": "+3:36"
+        },
+        {
+          "pos": 3,
+          "ciclista": "BELOKI Markel",
+          "equipe": "EF Education - EasyPost",
+          "tempo": "44:21:57",
+          "gap": "+4:16"
+        },
+        {
+          "pos": 4,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "44:22:26",
+          "gap": "+4:45"
+        },
+        {
+          "pos": 5,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "44:23:08",
+          "gap": "+5:27"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 11, de Porcari (Paper District) a Chiavari, traçado oficial de 195 km e 2.850 m de desnível, muito movimentado na segunda parte, com Passo del Termine, Colle di Guaitarola, Colla dei Scioli e o Red Bull KM em Cogorno e chegada plana, Jhonatan Narváez venceu a volata a dois contra Enric Mas em 4h33min43s (média oficial 42,744 km/h), com Diego Ulissi em 3º a 11 s. Foi o tris de Narváez neste Giro e a quinta vitória dele na Corsa Rosa. Afonso Eulálio chegou no grupo a 3min24s e manteve a Maglia Rosa por 27 s sobre Jonas Vingegaard; os lugares 1 a 9 da geral não mudaram, e Chris Harper, 4º na etapa, subiu ao 10º. Paul Magnier segue de Ciclamino e Jonas Vingegaard, de Azzurra.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/en/news/narvaez-bags-a-hat-trick-in-chiavari/",
+    "https://www.procyclingstats.com/race/giro-d-italia/2026/stage-11",
+    "https://www.cyclingnews.com/pro-cycling/racing/giro-d-italia-jhonatan-narvaez-outduels-enric-mas-for-victory-on-stage-11-as-breakaway-prevails/"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_11",
+  "sintetico": false
+}
