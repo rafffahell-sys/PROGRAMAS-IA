@@ -217,7 +217,8 @@ test("Corrida do Sesc concluída entra na vitrine e usa as fotos reais nas abas"
   assert.match(assets[sesc.kit], /^data:image\/webp;base64,/);
   assert.match(html, /overrides\['sesc-2026'\]/);
   assert.match(html, /Medalha e camisa em apresentação de catálogo, reconstruídas a partir das fotos dos kits\./);
-  assert.match(html, /e\.reconstructed\?'Medalha e camisa em apresentação de catálogo/);
+  assert.match(html, /Camisa em apresentação de catálogo, reconstruída a partir da foto do kit\./);
+  assert.match(html, /e\.reconstructed\?\(asset\(e\.medal\)&&asset\(e\.kit\)\?'Medalha e camisa em apresentação de catálogo/);
 });
 
 test("+B RUN 4ª Edição entra como prevista com local, horário e inscrição confirmados, sem dados pessoais", () => {
@@ -326,6 +327,51 @@ test("Circuito das Estações Outono 2027 entra como prevista, com inscrição c
   assert.deepEqual(ordem.map((e) => e.id), ["marinheiro-2026", "reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
   assert.match(html, /rafael-victoria-calendar-v8/);
   assert.match(html, /overrides\['estacoes-outono-2027'\]/);
+  assert.equal(html.includes("Número do pedido"), false);
+  assert.equal(html.includes("QR code"), false);
+});
+
+test("19ª Corrida do Marinheiro mostra a camisa em apresentação de catálogo, sem dados pessoais novos", () => {
+  const seed = extrairSeed(html);
+  const prova = seed.find((e) => e.id === "marinheiro-2026");
+  assert.equal(prova.name, "Corrida do Marinheiro");
+  assert.equal(prova.date, "05/12/2026");
+  assert.equal(prova.time, "17:00");
+  assert.equal(prova.location, "Praça Felipe Patroni");
+  assert.equal(prova.distance, "3 km");
+  assert.equal(prova.status, "previsto");
+  assert.equal(prova.registered, true);
+  assert.equal(prova.earned, false);
+  assert.equal(prova.type, "presencial");
+  assert.equal(prova.shirt, true);
+  assert.equal(prova.reconstructed, true);
+  assert.equal(prova.medal, "");
+  assert.equal(prova.kit, "img/marinheiro-kit.webp");
+  assert.match(prova.description, /19ª Corrida do Marinheiro/);
+  assert.match(prova.description, /apresentação de catálogo/);
+  assert.equal(/pedido|QR|R\$|Pix|pagamento|tamanho/i.test(prova.description), false);
+  assert.equal("pace" in prova || "ritmo" in prova || "posicao" in prova || "bib" in prova || "pedido" in prova, false);
+  assert.equal(Boolean(agenda(prova)), true);
+  assert.equal(futuras(prova), true);
+  assert.equal(earned(prova), false);
+  const inicio = html.indexOf("const ASSETS=");
+  const abre = html.indexOf("{", inicio);
+  let nivel = 0;
+  let assetsJson;
+  for (let i = abre; i < html.length; i += 1) {
+    if (html[i] === "{") nivel += 1;
+    else if (html[i] === "}") {
+      nivel -= 1;
+      if (nivel === 0) {
+        assetsJson = html.slice(abre, i + 1);
+        break;
+      }
+    }
+  }
+  const assets = JSON.parse(assetsJson);
+  assert.match(assets[prova.kit], /^data:image\/webp;base64,/);
+  assert.match(html, /rafael-victoria-calendar-v9/);
+  assert.match(html, /overrides\['marinheiro-2026'\]/);
   assert.equal(html.includes("Número do pedido"), false);
   assert.equal(html.includes("QR code"), false);
 });
