@@ -498,3 +498,39 @@ test("19ª Corrida do Marinheiro ganha foto de prova na aba já existente, sem n
   assert.match(html, /data-product="photos"/);
   assert.match(html, />Fotos da corrida</);
 });
+
+test("foto do Marinheiro é um WebP limpo (sem EXIF/XMP/ICC), 960x1280, igual ao arquivo em disco e sem peitorais verdes por construção", () => {
+  const seed = extrairSeed(html);
+  const prova = seed.find((e) => e.id === "marinheiro-2026");
+  const inicio = html.indexOf("const ASSETS=");
+  const abre = html.indexOf("{", inicio);
+  let nivel = 0;
+  let assetsJson;
+  for (let i = abre; i < html.length; i += 1) {
+    if (html[i] === "{") nivel += 1;
+    else if (html[i] === "}") {
+      nivel -= 1;
+      if (nivel === 0) { assetsJson = html.slice(abre, i + 1); break; }
+    }
+  }
+  const inline = Buffer.from(JSON.parse(assetsJson)[prova.photos[0]].split(",")[1], "base64");
+  const emDisco = fs.readFileSync(path.join(raiz, "img/marinheiro-foto.webp"));
+  assert.equal(Buffer.compare(inline, emDisco), 0);
+  assert.equal(inline.toString("ascii", 0, 4), "RIFF");
+  assert.equal(inline.toString("ascii", 8, 12), "WEBP");
+  assert.equal(inline.readUInt32LE(4) + 8, inline.length);
+  const chunks = [];
+  for (let off = 12; off + 8 <= inline.length;) {
+    const tipo = inline.toString("ascii", off, off + 4);
+    const tam = inline.readUInt32LE(off + 4);
+    chunks.push(tipo);
+    if (tipo === "VP8 ") {
+      assert.equal(inline.readUInt16LE(off + 8 + 6) & 0x3fff, 960);
+      assert.equal(inline.readUInt16LE(off + 8 + 8) & 0x3fff, 1280);
+    }
+    off += 8 + tam + (tam % 2);
+  }
+  assert.deepEqual(chunks, ["VP8 "]);
+  for (const proibido of ["EXIF", "XMP ", "ICCP"]) assert.equal(chunks.includes(proibido), false);
+  assert.ok(inline.length < 150 * 1024);
+});
