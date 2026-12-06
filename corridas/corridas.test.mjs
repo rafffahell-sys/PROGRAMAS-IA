@@ -490,7 +490,7 @@ test("19ª Corrida do Marinheiro entra como concluída, com medalha em catálogo
 test("19ª Corrida do Marinheiro ganha foto de prova na aba já existente, sem números de peito nem mudança na descrição", () => {
   const seed = extrairSeed(html);
   const prova = seed.find((e) => e.id === "marinheiro-2026");
-  assert.deepEqual(prova.photos, ["img/marinheiro-foto.webp"]);
+  assert.deepEqual(prova.photos, ["img/marinheiro-foto.webp", "img/marinheiro-foto-2.webp", "img/marinheiro-foto-3.webp"]);
   assert.equal(prova.description, "3 km na Praça Felipe Patroni. Camisa cinza clara com estampa azul e medalha dourada com âncora e Popeye da 19ª Corrida do Marinheiro, já na coleção.");
   assert.equal(prova.status, "concluido");
   assert.equal(prova.earned, true);
@@ -554,4 +554,52 @@ test("foto do Marinheiro é um WebP limpo (sem EXIF/XMP/ICC), 960x1280, igual ao
   assert.deepEqual(chunks, ["VP8 "]);
   for (const proibido of ["EXIF", "XMP ", "ICCP"]) assert.equal(chunks.includes(proibido), false);
   assert.ok(inline.length < 150 * 1024);
+});
+
+test("duas novas fotos do Marinheiro entram no campo photos, sem peitorais, como WebP limpo, e a migration v14 as aplica sem tirar a foto anterior", () => {
+  const seed = extrairSeed(html);
+  const prova = seed.find((e) => e.id === "marinheiro-2026");
+  assert.equal(prova.photos[0], "img/marinheiro-foto.webp");
+  assert.equal(prova.photos.length, 3);
+  assert.equal(prova.description, "3 km na Praça Felipe Patroni. Camisa cinza clara com estampa azul e medalha dourada com âncora e Popeye da 19ª Corrida do Marinheiro, já na coleção.");
+  const inicio = html.indexOf("const ASSETS=");
+  const abre = html.indexOf("{", inicio);
+  let nivel = 0;
+  let assetsJson;
+  for (let i = abre; i < html.length; i += 1) {
+    if (html[i] === "{") nivel += 1;
+    else if (html[i] === "}") {
+      nivel -= 1;
+      if (nivel === 0) { assetsJson = html.slice(abre, i + 1); break; }
+    }
+  }
+  const assets = JSON.parse(assetsJson);
+  const alturas = { "img/marinheiro-foto-2.webp": 1440, "img/marinheiro-foto-3.webp": 1438 };
+  for (const [caminho, altura] of Object.entries(alturas)) {
+    assert.ok(prova.photos.includes(caminho));
+    assert.match(assets[caminho], /^data:image\/webp;base64,/);
+    const inline = Buffer.from(assets[caminho].split(",")[1], "base64");
+    const emDisco = fs.readFileSync(path.join(raiz, caminho));
+    assert.equal(Buffer.compare(inline, emDisco), 0);
+    assert.equal(inline.toString("ascii", 0, 4), "RIFF");
+    assert.equal(inline.toString("ascii", 8, 12), "WEBP");
+    assert.equal(inline.readUInt32LE(4) + 8, inline.length);
+    const chunks = [];
+    for (let off = 12; off + 8 <= inline.length;) {
+      const tipo = inline.toString("ascii", off, off + 4);
+      const tam = inline.readUInt32LE(off + 4);
+      chunks.push(tipo);
+      if (tipo === "VP8 ") {
+        assert.equal(inline.readUInt16LE(off + 8 + 6) & 0x3fff, 960);
+        assert.equal(inline.readUInt16LE(off + 8 + 8) & 0x3fff, altura);
+      }
+      off += 8 + tam + (tam % 2);
+    }
+    assert.deepEqual(chunks, ["VP8 "]);
+    assert.ok(inline.length < 150 * 1024);
+  }
+  assert.equal(html.includes("0380"), false);
+  assert.equal(html.includes("0378"), false);
+  assert.match(html, /rafael-victoria-calendar-v14/);
+  assert.match(html, /revision='rafael-victoria-calendar-v14'[^]*?overrides\['marinheiro-2026'\]=\{\.\.\.overrides\['marinheiro-2026'\],id:'marinheiro-2026',photos:s\.photos\}/);
 });
