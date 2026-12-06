@@ -179,7 +179,7 @@ test("a página renderizada mostra os totais e o estado não concluído", async 
   assert.equal(marinheiro.querySelector(".badge")?.textContent, "Medalha conquistada");
   assert.equal(marinheiro.textContent.includes("Camisa em mãos"), true);
   assert.equal(marinheiro.textContent.includes("Uma memória guardada."), true);
-  assert.deepEqual([...marinheiro.querySelectorAll(".product-switch button")].map((b) => b.textContent), ["Medalha", "Camisa"]);
+  assert.deepEqual([...marinheiro.querySelectorAll(".product-switch button")].map((b) => b.textContent), ["Medalha", "Camisa", "Fotos da corrida"]);
   assert.match(vitrine.querySelector(".showcase-group:not(.upcoming):not(.unearned)").textContent, /Corrida do Marinheiro/);
 
   const abas = [...sesc.querySelectorAll(".product-switch button")].map((b) => b.textContent);
@@ -464,4 +464,37 @@ test("19ª Corrida do Marinheiro entra como concluída, com medalha em catálogo
   assert.match(assets[prova.kit], /^data:image\/webp;base64,/);
   assert.match(html, /rafael-victoria-calendar-v11/);
   assert.match(html, /earned:s\.earned,medal:s\.medal/);
+});
+
+test("19ª Corrida do Marinheiro ganha foto de prova na aba já existente, sem números de peito nem mudança na descrição", () => {
+  const seed = extrairSeed(html);
+  const prova = seed.find((e) => e.id === "marinheiro-2026");
+  assert.deepEqual(prova.photos, ["img/marinheiro-foto.webp"]);
+  assert.equal(prova.description, "3 km na Praça Felipe Patroni. Camisa cinza clara com estampa azul e medalha dourada com âncora e Popeye da 19ª Corrida do Marinheiro, já na coleção.");
+  assert.equal(prova.status, "concluido");
+  assert.equal(prova.earned, true);
+  assert.equal(prova.medal, "img/marinheiro-medal.webp");
+  assert.equal(prova.kit, "img/marinheiro-kit.webp");
+  assert.equal(html.includes("0380"), false);
+  assert.equal(html.includes("0378"), false);
+  assert.equal(/pedido|QR|R\$|Pix|pagamento|tamanho/i.test(prova.description), false);
+  const inicio = html.indexOf("const ASSETS=");
+  const abre = html.indexOf("{", inicio);
+  let nivel = 0;
+  let assetsJson;
+  for (let i = abre; i < html.length; i += 1) {
+    if (html[i] === "{") nivel += 1;
+    else if (html[i] === "}") {
+      nivel -= 1;
+      if (nivel === 0) { assetsJson = html.slice(abre, i + 1); break; }
+    }
+  }
+  const assets = JSON.parse(assetsJson);
+  assert.match(assets[prova.photos[0]], /^data:image\/webp;base64,/);
+  assert.equal(assets[prova.photos[0]].includes("0380"), false);
+  assert.equal(assets[prova.photos[0]].includes("0378"), false);
+  assert.match(html, /rafael-victoria-calendar-v12/);
+  assert.match(html, /overrides\['marinheiro-2026'\]=\{\.\.\.overrides\['marinheiro-2026'\],id:'marinheiro-2026',photos:s\.photos\}/);
+  assert.match(html, /data-product="photos"/);
+  assert.match(html, />Fotos da corrida</);
 });
