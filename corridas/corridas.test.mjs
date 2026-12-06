@@ -83,13 +83,13 @@ test("totais não incluem provas não concluídas nas medalhas, concluídas, pre
   const seed = extrairSeed(html);
   const calendario = seed.filter(agenda);
   const km = calendario.reduce((soma, e) => soma + parseKm(e.distance), 0);
-  assert.deepEqual(calendario.map((e) => e.id), ["imaculada-2026", "reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
-  assert.equal(calendario.length, 5);
-  assert.equal(km, 20);
+  assert.deepEqual(calendario.map((e) => e.id), ["reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
+  assert.equal(calendario.length, 4);
+  assert.equal(km, 17);
   assert.equal(calendario.some((e) => e.id === "aero-2026" || e.id === "montevideo" || e.id === "sesc-2026"), false);
-  assert.equal(seed.filter((e) => e.status === "concluido").length, 5);
-  assert.equal(seed.filter(earned).length, 5);
-  assert.equal(seed.filter(futuras).length, 7);
+  assert.equal(seed.filter((e) => e.status === "concluido").length, 6);
+  assert.equal(seed.filter(earned).length, 6);
+  assert.equal(seed.filter(futuras).length, 6);
   assert.equal(seed.length, 14);
   assert.equal(seed.filter((e) => e.status === "naoConcluida").length, 2);
 });
@@ -133,20 +133,20 @@ test("a página renderizada mostra os totais e o estado não concluído", async 
   });
   const doc = dom.window.document;
   assert.equal(doc.getElementById("total").textContent, "14");
-  assert.equal(doc.getElementById("done").textContent, "05");
-  assert.equal(doc.getElementById("future").textContent, "07");
-  assert.equal(doc.getElementById("medals").textContent, "05");
-  assert.equal(doc.getElementById("calendar-summary").textContent, "5 provas · 20 km · inscrições confirmadas");
+  assert.equal(doc.getElementById("done").textContent, "06");
+  assert.equal(doc.getElementById("future").textContent, "06");
+  assert.equal(doc.getElementById("medals").textContent, "06");
+  assert.equal(doc.getElementById("calendar-summary").textContent, "4 provas · 17 km · inscrições confirmadas");
   const agendaHtml = doc.getElementById("calendar-list").textContent;
   assert.equal(agendaHtml.includes("Aero Run"), false);
   assert.equal(agendaHtml.includes("Passos pela Rambla"), false);
   assert.equal(agendaHtml.includes("Corrida do Sesc"), false);
   assert.equal(agendaHtml.includes("Corrida do Marinheiro"), false);
+  assert.equal(agendaHtml.includes("Imaculada"), false);
   assert.equal(agendaHtml.includes("2ª Corrida Réveillon Run 2026"), true);
   assert.equal(agendaHtml.includes("São Paulo/SP"), true);
   assert.equal(agendaHtml.includes("horário a confirmar"), true);
   assert.deepEqual([...doc.querySelectorAll("#calendar-list .calendar-event h3")].map((el) => el.textContent), [
-    "1ª Corrida da Imaculada Conceição",
     "2ª Corrida Réveillon Run 2026",
     "Corrida de Belém 2027",
     "Circuito das Estações · Outono 2027",
@@ -181,6 +181,14 @@ test("a página renderizada mostra os totais e o estado não concluído", async 
   assert.equal(marinheiro.textContent.includes("Uma memória guardada."), true);
   assert.deepEqual([...marinheiro.querySelectorAll(".product-switch button")].map((b) => b.textContent), ["Medalha", "Camisa", "Fotos da corrida"]);
   assert.match(vitrine.querySelector(".showcase-group:not(.upcoming):not(.unearned)").textContent, /Corrida do Marinheiro/);
+  const imaculada = cartoes.find((el) => el.querySelector("h3")?.textContent === "1ª Corrida da Imaculada Conceição");
+  assert.equal(imaculada.querySelector(".badge")?.textContent, "Medalha conquistada");
+  assert.equal(imaculada.textContent.includes("Camisa em mãos"), true);
+  assert.equal(imaculada.textContent.includes("Próxima largada"), false);
+  assert.deepEqual([...imaculada.querySelectorAll(".product-switch button")].map((b) => b.textContent), ["Medalha", "Camisa"]);
+  assert.equal(imaculada.querySelector("img.medal")?.getAttribute("src")?.startsWith("data:image/webp"), true);
+  assert.match(vitrine.querySelector(".showcase-group:not(.upcoming):not(.unearned)").textContent, /1ª Corrida da Imaculada Conceição/);
+  assert.equal(vitrine.querySelector(".showcase-group.upcoming").textContent.includes("Imaculada"), false);
 
   const abas = [...sesc.querySelectorAll(".product-switch button")].map((b) => b.textContent);
   assert.deepEqual(abas, ["Medalha", "Camisa", "Fotos da corrida"]);
@@ -294,7 +302,7 @@ test("2ª Corrida Réveillon Run 2026 entra como prevista, só com a inscrição
   const ordem = calendario
     .slice()
     .sort((a, b) => toISO(a.date).localeCompare(toISO(b.date)) || (a.time || "").localeCompare(b.time || ""));
-  assert.deepEqual(ordem.map((e) => e.id), ["imaculada-2026", "reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
+  assert.deepEqual(ordem.map((e) => e.id), ["reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
   assert.equal(html.includes("formatClockLabel"), true);
 });
 
@@ -331,7 +339,7 @@ test("Circuito das Estações Outono 2027 entra como prevista, com inscrição c
   const ordem = calendario
     .slice()
     .sort((a, b) => toISO(a.date).localeCompare(toISO(b.date)) || (a.time || "").localeCompare(b.time || ""));
-  assert.deepEqual(ordem.map((e) => e.id), ["imaculada-2026", "reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
+  assert.deepEqual(ordem.map((e) => e.id), ["reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
   assert.match(html, /rafael-victoria-calendar-v8/);
   assert.match(html, /overrides\['estacoes-outono-2027'\]/);
   assert.equal(html.includes("Número do pedido"), false);
@@ -383,7 +391,7 @@ test("19ª Corrida do Marinheiro mostra a camisa em apresentação de catálogo,
   assert.equal(html.includes("QR code"), false);
 });
 
-test("1ª Corrida da Imaculada Conceição entra como caminhada prevista de Rafael e Samar, com camisa em catálogo", () => {
+test("1ª Corrida da Imaculada Conceição entra como caminhada concluída de Rafael e Samar, com camisa e medalha em catálogo", () => {
   const seed = extrairSeed(html);
   const prova = seed.find((e) => e.id === "imaculada-2026");
   assert.equal(prova.name, "1ª Corrida da Imaculada Conceição");
@@ -392,19 +400,24 @@ test("1ª Corrida da Imaculada Conceição entra como caminhada prevista de Rafa
   assert.equal(prova.time, "06:00");
   assert.equal(prova.location, "Paróquia Nossa Senhora da Conceição, Cidade Velha, Belém/PA");
   assert.equal(prova.distance, "3 km");
-  assert.equal(prova.status, "previsto");
+  assert.equal(prova.status, "concluido");
   assert.equal(prova.registered, true);
-  assert.equal(prova.earned, false);
+  assert.equal(prova.earned, true);
   assert.equal(prova.shirt, true);
   assert.equal(prova.reconstructed, true);
-  assert.equal(prova.medal, "");
+  assert.equal(prova.medal, "img/imaculada-medal.webp");
   assert.equal(prova.kit, "img/imaculada-kit.webp");
-  assert.match(prova.description, /Caminhada de 3 km/);
+  assert.match(prova.description, /Caminhada de 3 km na Cidade Velha/);
+  assert.match(prova.description, /medalha dourada envelhecida com a igreja em relevo/);
+  assert.match(prova.description, /Rumo aos 80 anos de Paróquia/);
+  assert.match(prova.description, /já na coleção/);
   assert.match(prova.description, /Rafael e Samar/);
   assert.equal(prova.description.includes("Victoria"), false);
-  assert.equal(/pedido|QR|R\$|Pix|pagamento|tamanho|CPF|telefone/i.test(prova.description), false);
+  assert.equal(/pedido|QR|R\$|Pix|pagamento|tamanho|CPF|telefone|pace|ritmo|colocação|posicao/i.test(prova.description), false);
   assert.equal("pace" in prova || "ritmo" in prova || "posicao" in prova || "bib" in prova || "pedido" in prova, false);
-  assert.equal(Boolean(agenda(prova)), true);
+  assert.equal(Boolean(agenda(prova)), false);
+  assert.equal(futuras(prova), false);
+  assert.equal(earned(prova), true);
   const inicio = html.indexOf("const ASSETS=");
   const abre = html.indexOf("{", inicio);
   let nivel = 0;
@@ -416,9 +429,17 @@ test("1ª Corrida da Imaculada Conceição entra como caminhada prevista de Rafa
       if (nivel === 0) { assetsJson = html.slice(abre, i + 1); break; }
     }
   }
-  assert.match(JSON.parse(assetsJson)[prova.kit], /^data:image\/webp;base64,/);
+  const assets = JSON.parse(assetsJson);
+  assert.match(assets[prova.kit], /^data:image\/webp;base64,/);
+  assert.match(assets[prova.medal], /^data:image\/webp;base64,/);
+  const arquivo = fs.readFileSync(path.join(raiz, prova.medal));
+  assert.equal(arquivo.subarray(0, 4).toString("latin1"), "RIFF");
+  assert.equal(arquivo.subarray(8, 12).toString("latin1"), "WEBP");
+  assert.equal(`data:image/webp;base64,${arquivo.toString("base64")}`, assets[prova.medal]);
   assert.match(html, /rafael-victoria-calendar-v10/);
   assert.match(html, /overrides\['imaculada-2026'\]/);
+  assert.match(html, /rafael-victoria-calendar-v13/);
+  assert.match(html, /overrides\['imaculada-2026'\]=\{\.\.\.overrides\['imaculada-2026'\],id:'imaculada-2026',status:s\.status,earned:s\.earned,medal:s\.medal/);
 });
 
 test("19ª Corrida do Marinheiro entra como concluída, com medalha em catálogo, fora da agenda e sem tempo ou colocação inventados", () => {
@@ -444,10 +465,10 @@ test("19ª Corrida do Marinheiro entra como concluída, com medalha em catálogo
   assert.equal(Boolean(agenda(prova)), false);
   assert.equal(futuras(prova), false);
   assert.equal(earned(prova), true);
-  assert.equal(seed.filter((e) => e.status === "concluido").length, 5);
-  assert.equal(seed.filter(earned).length, 5);
-  assert.equal(seed.filter(futuras).length, 7);
-  assert.deepEqual(seed.filter(agenda).map((e) => e.id), ["imaculada-2026", "reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
+  assert.equal(seed.filter((e) => e.status === "concluido").length, 6);
+  assert.equal(seed.filter(earned).length, 6);
+  assert.equal(seed.filter(futuras).length, 6);
+  assert.deepEqual(seed.filter(agenda).map((e) => e.id), ["reveillon-2026", "belem-2027", "estacoes-outono-2027", "nb-2027"]);
   const inicio = html.indexOf("const ASSETS=");
   const abre = html.indexOf("{", inicio);
   let nivel = 0;
