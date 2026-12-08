@@ -1,0 +1,408 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 12,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 12",
+    "urls": [
+      "https://www.giroditalia.it/en/tappe/stage-12-of-the-giro-ditalia-2026-imperia-novi-ligure/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/12/",
+      "https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/12/",
+      "https://www.giroditalia.it/en/news/alec-segaert-wins-stage-12-of-giro-ditalia-2026/",
+      "https://www.bbc.com/sport/cycling/articles/c4gv0nlde0go"
+    ],
+    "coletadoEm": "2026-12-08T00:40:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "Ao contrário da etapa 11, o site oficial publica as classificações acumuladas após a etapa 12 no arquivo https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/12/ (abas Maglia Rosa / CLGEN, Ciclamino / CLPUNGEN, Azzurra / CLGPMGEN e Bianca / CLGENGIO). A página de etapa /en/classifiche/di-tappa/12/ traz a ordem de chegada (160 classificados), os pontos do dia (CLPUN), os dois GPM do dia, o sprint intermediário, o Red Bull KM, a combatividade, a fuga, o Super Team do dia e a aba de ritirati (3 nomes). Os cabeçalhos de camisa dessa página de arquivo (Rosa VINGEGAARD, Azzurra CICCONE) não coincidem com as tabelas da própria página nem com a página oficial da etapa 12 (Rosa EULALIO, Ciclamino MAGNIER, Azzurra VINGEGAARD, Bianca EULALIO); não foram usados. A aba overall e o seletor Roma–Roma da página viva de classifiche também não foram usados.",
+      "O top 10 da etapa, os abbuoni de chegada, o top 10 da GC, o top 5 de cada camisa e os 3 ritirati saíram do site oficial. A notícia oficial da etapa confirma o top 3 da etapa (com o tempo e a média), o ataque a 3 km da chegada, o grupo de cerca de 60, os 6 s de abbuono de EULALIO no Red Bull KM e o top 3 da GC (sem o tempo do líder; intervalos +0:33 e +2:03). A BBC confirma o top 10 da etapa (tempos e intervalos) e o top 10 da GC (tempo do líder 48:10:38 e os mesmos intervalos). A MARCA e o CyclingFlash confirmam o top 5 da Azzurra (111 / 60 / 48 / 30 / 27).",
+      "Aritmética da GC a partir da etapa 11 (tempo após a etapa 11 + tempo oficial de chegada da etapa 12, menos abbuono oficial do Red Bull KM quando houver). O grupo dos líderes chegou a 3:53:03 / +0:03. EULALIO 44:17:41 + 3:53:03 − 0:06 = 48:10:38. VINGEGAARD 44:18:08 + 3:53:03 = 48:11:11 (+0:33). ARENSMAN 44:19:38 + 3:53:03 = 48:12:41 (+2:03). GALL 44:20:05 + 3:53:03 = 48:13:08 (+2:30). O'CONNOR 44:20:29 + 3:53:03 − 0:04 = 48:13:28 (+2:50). HINDLEY 44:20:47 + 3:53:03 = 48:13:50 (+3:12). STORER 44:21:09 + 3:53:03 = 48:14:12 (+3:34). GEE 44:21:15 + 3:53:03 = 48:14:18 (+3:40). PELLIZZARI 44:21:17 + 3:53:03 = 48:14:20 (+3:42). HARPER 44:21:50 + 3:53:03 = 48:14:53 (+4:15). BELOKI 44:21:57 + 3:53:03 − 0:02 = 48:14:58 (+4:20). RONDEL 44:22:26 + 3:53:03 = 48:15:29 (+4:51). PIGANZOLI 44:23:08 + 3:53:03 = 48:16:11 (+5:33). Tudo fecha com o arquivo oficial. Sem penalidades de tempo no top 10 da GC.",
+      "A página oficial da etapa 12 mostra Rosa EULALIO, Ciclamino MAGNIER, Azzurra VINGEGAARD e Bianca EULALIO. Como EULALIO lidera Rosa e Bianca, quemVeste da Bianca ficou null e fonteNaoDistingue true, como nas etapas 5 a 11. Nas outras três, quemVeste = líder.",
+      "Distância: o cabeçalho oficial da página da etapa (175 km), a notícia oficial (175 km em 3h53'00\", média 45,064 km/h), a classifica e o perfil oficial (175 km, 2.250 m) coincidem. A média 45,064 km/h é a oficial da notícia; o cálculo 175 km em 3:53:00 (13.980 s) dá 45,064377… km/h. mediaKmH gravado 45,06, arredondado do oficial 45,064. A BBC registra o mesmo 3:53:00 e os mesmos intervalos do top 10.",
+      "Desnível oficial: 2.250 m (Altitude Gain 2250m no cabeçalho da página da etapa e na ficha do perfil já publicada). Gravado o oficial.",
+      "Não há série oficial {xKm, elevM}; pontos do perfil permanecem vazios, como já estava no percurso. A imagem oficial de altimetria já estava publicada (img/perfis/giro-2026/etapa-12.jpg) e não foi substituída. GPM oficiais do dia na classifica: Colle Giovo km 107 (9-4-2-1) e Bric Berton km 123 (9-4-2-1). Sprint intermediário: Stella km 100 (12-8-5-3-1). O percurso já listava Colle Giovo e Bric Berton como 3ª categoria e Stella como intermediário, sem quilometragem; a classifica do dia preenche os km. A info técnica oficial descreve os últimos 3 km praticamente em reta, a última curva a 3.000 m e a reta final de 2.800 m em asfalto de 7,5 m.",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:10 a SEGAERT, 0:06 a AERTS, 0:04 a SILVA e “-” nos demais classificados (só a bonificação de chegada 10-6-4). Os 6-4-2 do Red Bull KM não entram nessa coluna e sim na GC: EULALIO, O'CONNOR e BELOKI, nesta ordem, com pontuação oficial do Red Bull 15-8-5-3-1 (também HINDLEY e KUSS). O sprint intermediário de Stella tem só pontuação da Ciclamino (12-8-5-3-1); ninguém do top 10 da etapa além dos três primeiros, nem do top 10 da GC além de EULALIO (6 s no Red Bull) e O'CONNOR (4 s no Red Bull), recebeu abbuono.",
+      "Tipo gravado como ondulada, já no percurso: categoria b do art. 17, com dois GPM de 3ª categoria, sprint intermediário e Red Bull KM, e chegada plana em Novi Ligure (reta final de 2.800 m). Não é chegada em alto de porto.",
+      "Abandonos oficiais da etapa 12: 3 (Withdrawn: 3 no cabeçalho da página da etapa; a aba official withdrawals / ritirati da classifica /en/classifiche/di-tappa/12/ lista VAN EETVELT Lennert, BAX Sjoerd e ROMO Javier, sem distinguir DNF, DNS ou OTL). Partentes: 163, coerente com os 163 classificados da etapa 11 (167 − 4) e com 160 classificados na ordem oficial desta etapa (163 − 3 = 160). A GC oficial após a etapa 12 também tem 160 corredores. Não há indício de DNS separado no oficial.",
+      "Ciclamino após a etapa 12: MAGNIER 130 (não pontuou; a notícia oficial relata que ele e MILAN foram cortados no Bric Berton e não retornaram), NARVAEZ 119 (111 + 8 do dia, 8º na chegada), MILAN 76 (não pontuou), SILVA Guillermo Thomas 70 (45 + 25 do dia, 3º na chegada) e SEGAERT 62 (50 do dia, vencedor; 5º da acumulada). TAROZZI, 4º com 48 após a etapa 11, somou os 12 do sprint de Stella e ficou com 60, em 6º. A escala oficial de chegada desta etapa (categoria b), lida nos pontos do dia da aba CLPUN, é 50-35-25-18-14-12-10-8-7-6-5-4-3-2-1, somada ao intermediário 12-8-5-3-1, e fecha com SEGAERT 50, AERTS 35, SILVA 25, VERNON 18, STUYVEN 14, AULAR 12, TAROZZI 12, MIHKELS 10, NARVAEZ 8, VAN DER LEE 8, ZAMBANINI 7, LOLAND 6, GONZALEZ 5, GEENS 5, BUSATTO 4, NAESEN 3, DVERSNES 3, VAN DIJKE 2, MIFSUD 1 e JACOBS 1. O arquivo oficial confirma o top 5 acumulado 130 / 119 / 76 / 70 / 62. O nome SILVA aparece como Guillermo SILVA nas tabelas oficiais de classifica e como Guillermo Thomas Silva na notícia oficial e na BBC (“Thomas Silva”); manteve-se SILVA Guillermo Thomas, como nas etapas anteriores.",
+      "Azzurra após a etapa 12: VINGEGAARD 111, SEVILLA 60, GALL 48 e BAIS 30 seguem inalterados (não pontuaram nos GPM do dia). RUBIO subiu a 27 (22 + 1 no Colle Giovo e + 4 no Bric Berton). Escalas oficiais do dia: Colle Giovo 9-4-2-1 e Bric Berton 9-4-2-1 (a mesma escala de 3ª categoria já usada na etapa 11). O arquivo oficial confirma 111 / 60 / 48 / 30 / 27, cruzado com a MARCA e o CyclingFlash.",
+      "Bianca: EULALIO 48:10:38, PELLIZZARI +3:42, BELOKI +4:20 (com 2 s de abbuono no Red Bull KM), RONDEL +4:51, PIGANZOLI +5:33. Ordem inalterada em relação à etapa 11. O arquivo oficial confirma os cinco tempos e intervalos; a aritmética a partir da etapa 11 fecha.",
+      "Classificação de equipes: o oficial publica o Super Team do dia (BAHRAIN VICTORIOUS 11:39:06; NSN CYCLING TEAM e vários outros a +0:03). A aba CLSQAGEN do arquivo de gerais desta etapa não trouxe lista de equipes. equipes.top5 ficou null, como nas etapas anteriores.",
+      "O PCS, na URL https://www.procyclingstats.com/race/giro-d-italia/2026/stage-12, devolveu HTTP 403 nesta coleta e não foi usado para conferir números. A BBC e a notícia oficial cobriram o cruzamento do top 10 da etapa e da GC.",
+      "A notícia oficial relata o ataque de SEGAERT a 3 km da chegada (cerca de 50 m de vantagem imediatamente), o 1-2 belga (AERTS em 2º, primeiro pódio de estrada da carreira profissional aos 32 anos; último 1-2 belga no Giro em 1978, em Silvi Marina), SILVA em 3º no grupo de cerca de 60, a fuga inicial de cinco (GEENS, TAROZZI, VAN DER LEE, LOPEZ Juan Pedro e BAIS), o corte de MAGNIER e MILAN no Bric Berton (a 1 min no alto, com 52 km restantes, sem retorno) e os 6 s de EULALIO no Red Bull KM, com a Rosa nas mãos da Bahrain Victorious pelo nono dia. A info técnica oficial confirma a última curva a 3.000 m e a reta final de 2.800 m. A Cyclingnews escreveu ataque a 3,5 km; gravou-se o 3 km da notícia e da ficha técnica oficiais."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "SEGAERT Alec",
+        "equipe": "Bahrain Victorious",
+        "tempo": "3:53:00",
+        "gap": "0:00",
+        "abbuono": "0:10"
+      },
+      {
+        "pos": 2,
+        "ciclista": "AERTS Toon",
+        "equipe": "Lotto Intermarché",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": "0:06"
+      },
+      {
+        "pos": 3,
+        "ciclista": "SILVA Guillermo Thomas",
+        "equipe": "XDS Astana Team",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 4,
+        "ciclista": "VERNON Ethan",
+        "equipe": "NSN Cycling Team",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 5,
+        "ciclista": "STUYVEN Jasper",
+        "equipe": "Soudal Quick-Step",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "AULAR Orluis",
+        "equipe": "Movistar Team",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 7,
+        "ciclista": "MIHKELS Madis",
+        "equipe": "EF Education - EasyPost",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "NARVAEZ Jhonatan",
+        "equipe": "UAE Team Emirates XRG",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "ZAMBANINI Edoardo",
+        "equipe": "Bahrain Victorious",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      },
+      {
+        "pos": 10,
+        "ciclista": "LOLAND Sakarias Koller",
+        "equipe": "Uno-X Mobility",
+        "tempo": "3:53:03",
+        "gap": "0:03",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "SEGAERT Alec",
+      "equipe": "Bahrain Victorious",
+      "tempo": "3:53:00"
+    },
+    "mediaKmH": 45.06,
+    "abandonos": 3,
+    "partentes": 163
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "48:10:38",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "48:11:11",
+        "gap": "+0:33"
+      },
+      {
+        "pos": 3,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "48:12:41",
+        "gap": "+2:03"
+      },
+      {
+        "pos": 4,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "48:13:08",
+        "gap": "+2:30"
+      },
+      {
+        "pos": 5,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "48:13:28",
+        "gap": "+2:50"
+      },
+      {
+        "pos": 6,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "48:13:50",
+        "gap": "+3:12"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "48:14:12",
+        "gap": "+3:34"
+      },
+      {
+        "pos": 8,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "48:14:18",
+        "gap": "+3:40"
+      },
+      {
+        "pos": 9,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "48:14:20",
+        "gap": "+3:42"
+      },
+      {
+        "pos": 10,
+        "ciclista": "HARPER Chris",
+        "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+        "tempo": "48:14:53",
+        "gap": "+4:15"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "48:10:38",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "48:11:11",
+          "gap": "+0:33"
+        },
+        {
+          "pos": 3,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "48:12:41",
+          "gap": "+2:03"
+        },
+        {
+          "pos": 4,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "48:13:08",
+          "gap": "+2:30"
+        },
+        {
+          "pos": 5,
+          "ciclista": "O'CONNOR Ben",
+          "equipe": "Team Jayco Alula",
+          "tempo": "48:13:28",
+          "gap": "+2:50"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 130,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 119,
+          "diff": 11
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 76,
+          "diff": 54
+        },
+        {
+          "pos": 4,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 70,
+          "diff": 60
+        },
+        {
+          "pos": 5,
+          "ciclista": "SEGAERT Alec",
+          "equipe": "Bahrain Victorious",
+          "pontos": 62,
+          "diff": 68
+        }
+      ],
+      "lider": "MAGNIER Paul",
+      "quemVeste": "MAGNIER Paul",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 111,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "SEVILLA Diego Pablo",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 60,
+          "diff": 51
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 48,
+          "diff": 63
+        },
+        {
+          "pos": 4,
+          "ciclista": "BAIS Mattia",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 30,
+          "diff": 81
+        },
+        {
+          "pos": 5,
+          "ciclista": "RUBIO Einer",
+          "equipe": "Movistar Team",
+          "pontos": 27,
+          "diff": 84
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "48:10:38",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "48:14:20",
+          "gap": "+3:42"
+        },
+        {
+          "pos": 3,
+          "ciclista": "BELOKI Markel",
+          "equipe": "EF Education - EasyPost",
+          "tempo": "48:14:58",
+          "gap": "+4:20"
+        },
+        {
+          "pos": 4,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "48:15:29",
+          "gap": "+4:51"
+        },
+        {
+          "pos": 5,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "48:16:11",
+          "gap": "+5:33"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 12, de Imperia a Novi Ligure, traçado oficial de 175 km e 2.250 m de desnível, com o sprint intermediário em Stella, os GPM de Colle Giovo e Bric Berton e o Red Bull KM, Alec Segaert venceu em ataque solitário a 3 km da chegada, em 3h53min00s (média oficial 45,064 km/h). Toon Aerts foi 2º e Guillermo Thomas Silva, 3º, a 3 s, à frente de um grupo reduzido a cerca de 60. Afonso Eulálio levou os 6 s de abbuono no Red Bull KM, chegou nesse grupo e manteve a Maglia Rosa, agora com 33 s sobre Jonas Vingegaard; Thymen Arensman segue 3º a 2min03s. Paul Magnier permanece de Ciclamino e Jonas Vingegaard, de Azzurra.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/en/news/alec-segaert-wins-stage-12-of-giro-ditalia-2026/",
+    "https://www.bbc.com/sport/cycling/articles/c4gv0nlde0go",
+    "https://www.cyclingnews.com/pro-cycling/racing/giro-d-italia-long-range-attack-lands-alec-segaert-surprise-victory-on-stage-12/"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_12",
+  "sintetico": false
+}
