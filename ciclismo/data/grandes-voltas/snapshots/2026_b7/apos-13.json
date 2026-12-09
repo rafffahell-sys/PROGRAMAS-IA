@@ -1,0 +1,407 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 13,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 13",
+    "urls": [
+      "https://www.giroditalia.it/en/tappe/stage-13-of-the-giro-ditalia-2026-alessandria-verbania/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/13/",
+      "https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/13/",
+      "https://www.giroditalia.it/news/alberto-bettiol-vince-tappa-13-del-giro-ditalia-2026/",
+      "https://www.gazzetta.it/Giroditalia/22-05-2026/giro-d-italia-la-classifica-aggiornata-dopo-la-13a-tappa.shtml"
+    ],
+    "coletadoEm": "2026-12-09T00:20:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "O site oficial publica as classificações acumuladas após a etapa 13 no arquivo https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/13/ (abas Maglia Rosa / CLGEN, Ciclamino / CLPUNGEN, Azzurra / CLGPMGEN e Bianca / CLGENGIO). A página de etapa /en/classifiche/di-tappa/13/ traz a ordem de chegada (160 classificados), os pontos do dia (CLPUN), os dois GPM do dia, o sprint intermediário, o Red Bull KM, a fuga e o Super Team do dia; não há aba de ritirati. Os cabeçalhos de camisa da página de arquivo de gerais (Rosa VINGEGAARD, Azzurra CICCONE) não coincidem com as tabelas da própria página nem com a página oficial da etapa 13 (Rosa EULALIO, Ciclamino MAGNIER, Azzurra VINGEGAARD, Bianca EULALIO); não foram usados. A aba overall e o seletor Roma–Roma da página viva de classifiche também não foram usados.",
+      "O top 10 da etapa, os abbuoni, o top 10 da GC, o top 5 de cada camisa e o withdrawn 0 saíram do site oficial. A notícia oficial em italiano confirma o top 3 da etapa (tempo do vencedor e intervalos 26 s e 44 s), a fuga de 15, o ataque na subida de Ungiasca e o top 3 da GC (intervalos +0:33 e +2:03). A Gazzetta confirma o top 10 da etapa e o top 10 da GC, com o grupo da geral a 13'06\". A Cyclingnews confirma a vitória em solitário na subida final, os intervalos do pódio, os 189 km da etapa e a média 48,456 km/h.",
+      "Aritmética da GC a partir da etapa 12 (tempo após a etapa 12 + tempo oficial de chegada da etapa 13 do grupo da geral, 4:04:39 / +13:06, sem abbuono na coluna oficial e sem penalidades de tempo no top 10). EULALIO 48:10:38 + 4:04:39 = 52:15:17. VINGEGAARD 48:11:11 + 4:04:39 = 52:15:50 (+0:33). ARENSMAN 48:12:41 + 4:04:39 = 52:17:20 (+2:03). GALL 48:13:08 + 4:04:39 = 52:17:47 (+2:30). O'CONNOR 48:13:28 + 4:04:39 = 52:18:07 (+2:50). HINDLEY 48:13:50 + 4:04:39 = 52:18:29 (+3:12). STORER 48:14:12 + 4:04:39 = 52:18:51 (+3:34). GEE 48:14:18 + 4:04:39 = 52:18:57 (+3:40). PELLIZZARI 48:14:20 + 4:04:39 = 52:18:59 (+3:42). HARPER 48:14:53 + 4:04:39 = 52:19:32 (+4:15). Tudo fecha com o arquivo oficial. A ordem e os intervalos do top 10 não mudaram.",
+      "A página oficial da etapa 13 mostra Rosa EULALIO, Ciclamino MAGNIER, Azzurra VINGEGAARD e Bianca EULALIO. Como EULALIO lidera Rosa e Bianca, quemVeste da Bianca ficou null e fonteNaoDistingue true, como nas etapas 5 a 12. Nas outras três, quemVeste = líder.",
+      "Distância: o cabeçalho oficial da página da etapa (189 km), o perfil oficial de altimetria (o eixo termina em 189,0) e a cronotabela oficial (cabeçalho km 189; linha de Verbania, Piazza Garibaldi, 189,0 km; D = 1400 m) coincidem em 189 km. A notícia oficial em italiano escreve “187 km in 3h51’33”, media di 48.456 km/h”. Essa média fecha com 187 km (187 × 3600 / 13.893 s = 48,456 km/h) e não com 189 km (48,974 km/h). Gravado o 189 km da ficha, do perfil e da cronotabela, já publicado no percurso (kmNaFicha 189). mediaKmH gravado 48,46, arredondado da média oficial declarada 48,456, sem recalcular pela distância de 189 km.",
+      "Desnível oficial: 1.400 m (Altitude Gain 1400m no cabeçalho da página da etapa e D = 1400 m na cronotabela). Gravado o oficial.",
+      "Não há série oficial {xKm, elevM}; pontos do perfil permanecem vazios, como já estava no percurso. A imagem oficial de altimetria já estava publicada (img/perfis/giro-2026/etapa-13.jpg) e não foi substituída. A info técnica oficial descreve etapa plana por 160 km, mais exigente nos 30 km finais, com Bieno de inclinações administráveis e Ungiasca com vários quilômetros acima de 10%, descida até Verbania, últimos 3 km à beira do lago e reta final de 300 m em asfalto de 7 m. Quilometragem dos pontos: a cronotabela oficial marca Stresa 155,7, Bieno 167,7 (4ª cat.), Red Bull KM 172,3 e Ungiasca 175,7 (3ª cat.). As abas da classifica do dia rotulam Intermediate Sprint: Stresa - km 153, KOM: Bieno - km 165 e KOM: Ungiasca - km 173. Não se alterou o percurso, cujos xKm já estavam nulos.",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:12 a BETTIOL, 0:06 a LEKNESSUND, 0:04 a STUYVEN, 0:04 a KENCH (6º na etapa) e “-” nos demais do top 10. O Red Bull KM do dia: HUENS 15, KENCH 8, BETTIOL 5, VALGREN 3, LEKNESSUND 1. Os totais fecham com a bonificação de chegada 10-6-4 mais a do Red Bull KM 6-4-2 (HUENS 6 s, KENCH 4 s, BETTIOL 2 s). Ninguém do top 10 da GC recebeu abbuono; todos chegaram no grupo a 4:04:39.",
+      "Tipo gravado como mista, já no percurso: categoria c do art. 17. Texto técnico oficial: etapa plana por 160 km, subitamente mais exigente nos 30 km finais, com chegada após descida em Verbania, não em alto de porto.",
+      "Abandonos oficiais da etapa 13: 0 (Withdrawn: 0 no cabeçalho da página da etapa; a classifica /en/classifiche/di-tappa/13/ não tem aba de ritirati). Partentes: 160, coerente com os 160 classificados da etapa 12 e com 160 classificados na ordem oficial desta etapa. A GC oficial após a etapa 13 também tem 160 corredores.",
+      "Ciclamino após a etapa 13: MAGNIER 130, NARVAEZ 119 e MILAN 76 seguem inalterados (não pontuaram no dia). STUYVEN sobe a 4º com 71 (54 após a etapa 12 + 17 do dia). SILVA Guillermo Thomas fica 5º com 70, inalterado. A escala de chegada desta etapa (categoria c), lida nos pontos do dia da aba CLPUN somados ao sprint intermediário de Stresa (12-8-5-3-1), é 25-18-12-8-6-5-4-3-2-1 e fecha: BETTIOL 25, LEKNESSUND 18, STUYVEN 12 + 5 = 17, SEVILLA 1 + 12 = 13, BUSATTO 3 + 8 = 11, VALGREN 8, DONOVAN 6, KENCH 5, BJERG 4, WARBASSE 3, HOELGAARD 2, MAESTRI 1. O arquivo oficial confirma o top 5 acumulado 130 / 119 / 76 / 71 / 70.",
+      "Azzurra após a etapa 13: VINGEGAARD 111, GALL 48, BAIS 30 e RUBIO 27 seguem inalterados. SEVILLA sobe a 63 (60 + 3 do Bieno, onde foi 1º). Escalas oficiais do dia: Bieno 3-2-1 (4ª cat.: SEVILLA 3, JACOBS 2, MAESTRI 1) e Ungiasca 9-4-2-1 (3ª cat.: BETTIOL 9, LEKNESSUND 4, KENCH 2, VALGREN 1). O arquivo oficial confirma o top 5 111 / 63 / 48 / 30 / 27.",
+      "Bianca: EULALIO 52:15:17, PELLIZZARI +3:42, BELOKI +4:20, RONDEL +4:51, PIGANZOLI +5:33. Ordem inalterada em relação à etapa 12. O arquivo oficial confirma os cinco tempos e intervalos; a aritmética a partir da etapa 12 fecha, todos no grupo a 4:04:39 e sem abbuono.",
+      "Classificação de equipes: o oficial publica o Super Team do dia (GROUPAMA-FDJ UNITED 11:43:21; UNO-X MOBILITY +6:25; TEAM POLTI VISITMALTA +7:47). Não há classificação geral de equipes confiável no oficial após a etapa 13. equipes.top5 ficou null, como nas etapas anteriores.",
+      "O PCS, na URL https://www.procyclingstats.com/race/giro-d-italia/2026/stage-13, devolveu HTTP 403 nesta coleta e não foi usado para conferir números."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "BETTIOL Alberto",
+        "equipe": "XDS Astana Team",
+        "tempo": "3:51:33",
+        "gap": "0:00",
+        "abbuono": "0:12"
+      },
+      {
+        "pos": 2,
+        "ciclista": "LEKNESSUND Andreas",
+        "equipe": "Uno-X Mobility",
+        "tempo": "3:51:59",
+        "gap": "0:26",
+        "abbuono": "0:06"
+      },
+      {
+        "pos": 3,
+        "ciclista": "STUYVEN Jasper",
+        "equipe": "Soudal Quick-Step",
+        "tempo": "3:52:17",
+        "gap": "0:44",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 4,
+        "ciclista": "VALGREN Michael",
+        "equipe": "EF Education - EasyPost",
+        "tempo": "3:52:17",
+        "gap": "0:44",
+        "abbuono": null
+      },
+      {
+        "pos": 5,
+        "ciclista": "DONOVAN Mark",
+        "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+        "tempo": "3:52:17",
+        "gap": "0:44",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "KENCH Joshua",
+        "equipe": "Groupama-FDJ United",
+        "tempo": "3:52:17",
+        "gap": "0:44",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 7,
+        "ciclista": "BJERG Mikkel",
+        "equipe": "UAE Team Emirates XRG",
+        "tempo": "3:53:06",
+        "gap": "1:33",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "BUSATTO Francesco",
+        "equipe": "Alpecin-Premier Tech",
+        "tempo": "3:53:08",
+        "gap": "1:35",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "HOELGAARD Markus",
+        "equipe": "Uno-X Mobility",
+        "tempo": "3:53:08",
+        "gap": "1:35",
+        "abbuono": null
+      },
+      {
+        "pos": 10,
+        "ciclista": "SEVILLA Diego Pablo",
+        "equipe": "Team Polti VisitMalta",
+        "tempo": "3:53:08",
+        "gap": "1:35",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "BETTIOL Alberto",
+      "equipe": "XDS Astana Team",
+      "tempo": "3:51:33"
+    },
+    "mediaKmH": 48.46,
+    "abandonos": 0,
+    "partentes": 160
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "52:15:17",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "52:15:50",
+        "gap": "+0:33"
+      },
+      {
+        "pos": 3,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "52:17:20",
+        "gap": "+2:03"
+      },
+      {
+        "pos": 4,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "52:17:47",
+        "gap": "+2:30"
+      },
+      {
+        "pos": 5,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "52:18:07",
+        "gap": "+2:50"
+      },
+      {
+        "pos": 6,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "52:18:29",
+        "gap": "+3:12"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "52:18:51",
+        "gap": "+3:34"
+      },
+      {
+        "pos": 8,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "52:18:57",
+        "gap": "+3:40"
+      },
+      {
+        "pos": 9,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "52:18:59",
+        "gap": "+3:42"
+      },
+      {
+        "pos": 10,
+        "ciclista": "HARPER Chris",
+        "equipe": "Pinarello-Q36.5 Pro Cycling Team",
+        "tempo": "52:19:32",
+        "gap": "+4:15"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "52:15:17",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "52:15:50",
+          "gap": "+0:33"
+        },
+        {
+          "pos": 3,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "52:17:20",
+          "gap": "+2:03"
+        },
+        {
+          "pos": 4,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "52:17:47",
+          "gap": "+2:30"
+        },
+        {
+          "pos": 5,
+          "ciclista": "O'CONNOR Ben",
+          "equipe": "Team Jayco Alula",
+          "tempo": "52:18:07",
+          "gap": "+2:50"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 130,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 119,
+          "diff": 11
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 76,
+          "diff": 54
+        },
+        {
+          "pos": 4,
+          "ciclista": "STUYVEN Jasper",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 71,
+          "diff": 59
+        },
+        {
+          "pos": 5,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 70,
+          "diff": 60
+        }
+      ],
+      "lider": "MAGNIER Paul",
+      "quemVeste": "MAGNIER Paul",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 111,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "SEVILLA Diego Pablo",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 63,
+          "diff": 48
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 48,
+          "diff": 63
+        },
+        {
+          "pos": 4,
+          "ciclista": "BAIS Mattia",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 30,
+          "diff": 81
+        },
+        {
+          "pos": 5,
+          "ciclista": "RUBIO Einer",
+          "equipe": "Movistar Team",
+          "pontos": 27,
+          "diff": 84
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "52:15:17",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "52:18:59",
+          "gap": "+3:42"
+        },
+        {
+          "pos": 3,
+          "ciclista": "BELOKI Markel",
+          "equipe": "EF Education - EasyPost",
+          "tempo": "52:19:37",
+          "gap": "+4:20"
+        },
+        {
+          "pos": 4,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "52:20:08",
+          "gap": "+4:51"
+        },
+        {
+          "pos": 5,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "52:20:50",
+          "gap": "+5:33"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 13, de Alessandria a Verbania, traçado oficial de 189 km e 1.400 m de desnível, plano nos primeiros 160 km e mais exigente nos 30 km finais, com o sprint intermediário em Stresa, os GPM de Bieno e Ungiasca e o Red Bull KM, Alberto Bettiol venceu em solitário após atacar na subida de Ungiasca, em 3h51min33s (média oficial 48,456 km/h). Andreas Leknessund foi 2º a 26 s, e Jasper Stuyven, 3º a 44 s, numa fuga de 15 corredores. Afonso Eulálio chegou no grupo da classificação geral, a 13min06s, e manteve a Maglia Rosa por 33 s sobre Jonas Vingegaard; Thymen Arensman segue 3º a 2min03s. Paul Magnier permanece de Ciclamino e Jonas Vingegaard, de Azzurra.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/news/alberto-bettiol-vince-tappa-13-del-giro-ditalia-2026/",
+    "https://www.gazzetta.it/Giroditalia/22-05-2026/giro-d-italia-la-classifica-aggiornata-dopo-la-13a-tappa.shtml",
+    "https://www.cyclingnews.com/pro-cycling/racing/giro-d-italia-alberto-bettiol-marches-to-solo-victory-on-stage-13-vaulting-from-breakaway-on-final-climb/"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_13",
+  "sintetico": false
+}
