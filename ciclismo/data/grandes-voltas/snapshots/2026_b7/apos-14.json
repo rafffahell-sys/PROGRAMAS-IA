@@ -1,0 +1,408 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 14,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 14",
+    "urls": [
+      "https://www.giroditalia.it/en/archivio/stage-14-of-the-giro-ditalia-2026-aosta-pila-gressan/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/14/",
+      "https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/14/",
+      "https://www.giroditalia.it/news/jonas-vingegaard-vince-tappa-14-del-giro-ditalia-2026/",
+      "https://www.bbc.co.uk/sport/cycling/articles/c4g9xdj29gzo"
+    ],
+    "coletadoEm": "2026-12-10T00:27:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "O site oficial publica as classificações acumuladas após a etapa 14 no arquivo https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/14/ (abas Maglia Rosa / CLGEN, Ciclamino / CLPUNGEN, Azzurra / CLGPMGEN e Bianca / CLGENGIO). A página de etapa /en/classifiche/di-tappa/14/ traz a ordem de chegada (159 classificados), os pontos do dia (CLPUN), os cinco GPM do dia, o sprint intermediário de Roisan, o Red Bull KM e o Super Team do dia, além da aba Stage 14 official withdrawals. No cabeçalho de camisa da página de arquivo de gerais, a Rosa (VINGEGAARD) e a Bianca (EULALIO) coincidem com as tabelas; a Ciclamino (MAGNIER) e a Azzurra (CICCONE) não coincidem com as tabelas da própria página nem com a página oficial da etapa 14 (Rosa VINGEGAARD, Ciclamino NARVAEZ, Azzurra VINGEGAARD, Bianca EULALIO). Os cabeçalhos divergentes não foram usados.",
+      "O top 10 da etapa, os abbuoni, o top 10 da GC, o top 5 de cada camisa e o withdrawn 1 saíram do site oficial. A BBC confirma o top 10 da etapa e o top 10 da GC, com os mesmos tempos e intervalos. A notícia oficial em francês confirma o top 10 da etapa, o top 10 da GC e os líderes das quatro camisas. A notícia oficial em italiano confirma o tempo do vencedor, a média 34,246 km/h e os intervalos do pódio da etapa no quadro de resultados (49 s e 58 s); no corpo do texto, a mesma notícia escreve 48 segundos para o 2º. Gravado o 0:49 da coluna oficial da ordem de chegada, do quadro de resultados italiano, da notícia francesa e da BBC.",
+      "Aritmética da GC a partir da etapa 13 (tempo após a etapa 13 + tempo oficial de chegada da etapa 14 − abbuono da coluna oficial). VINGEGAARD 52:15:50 + 3:53:01 − 0:10 = 56:08:41. EULALIO 52:15:17 + 3:55:50 = 56:11:07 (+2:26). GALL 52:17:47 + 3:53:50 − 0:06 = 56:11:31 (+2:50). ARENSMAN 52:17:20 + 3:54:24 = 56:11:44 (+3:03). HINDLEY 52:18:29 + 3:53:59 − 0:04 = 56:12:24 (+3:43). PELLIZZARI 52:18:59 + 3:54:04 = 56:13:03 (+4:22). STORER 52:18:51 + 3:54:36 = 56:13:27 (+4:46). O'CONNOR 52:18:07 + 3:55:56 = 56:14:03 (+5:22). GEE 52:18:57 + 3:55:25 = 56:14:22 (+5:41). PIGANZOLI não estava no top 10 da GC após a etapa 13; o tempo 56:14:54 (+6:13) é o da tabela oficial CLGEN. Tudo o que pôde ser somado fecha com o arquivo oficial.",
+      "A página oficial da etapa 14 mostra Rosa VINGEGAARD, Ciclamino NARVAEZ, Azzurra VINGEGAARD e Bianca EULALIO. Como VINGEGAARD lidera Rosa e Azzurra, quemVeste da Azzurra ficou null e fonteNaoDistingue true. A Bianca é liderada por EULALIO, distinto do líder da Rosa, então quemVeste da Bianca é EULALIO e fonteNaoDistingue false. Na Ciclamino, o líder NARVAEZ é distinto do líder da Rosa, então quemVeste = NARVAEZ.",
+      "Distância: o cabeçalho oficial da página da etapa (133 km), o perfil oficial de altimetria (o eixo termina em 133,0) e a cronotabela oficial (cabeçalho km 133; chegada PILA (Gressan) 133,0) coincidem em 133 km. A notícia oficial em italiano escreve “133 km in 3h53’01”, media di 34.246 km/h”. Essa média fecha com 133 km (133 × 3600 / 13.981 s = 34,246 km/h). mediaKmH gravado 34,25, arredondado da média oficial declarada 34,246.",
+      "Desnível: o cabeçalho oficial da página da etapa (Altitude Gain 4350m), a cronotabela oficial (D = 4350 m) e a notícia oficial em francês (4 350 mètres) coincidem em 4.350 m, igual ao percurso já publicado (desnivelM 4350). A notícia oficial em inglês escreve “4,400 metres of elevation gain”. Gravado o 4.350 m do cabeçalho, da cronotabela, da notícia francesa e do percurso.",
+      "Não há série oficial {xKm, elevM}; pontos do perfil permanecem vazios, como já estava no percurso. A imagem oficial de altimetria já estava publicada (img/perfis/giro-2026/etapa-14.jpg) e não foi substituída. A cronotabela oficial marca o sprint intermediário de Roisan no km 53,9 e os GPM Saint-Barthélémy km 18,1 (1ª cat.), Doues km 61,8 (3ª cat.), Lin Noir km 82,3 (1ª cat.), Verrogne km 92,1 (2ª cat.) e Pila (Gressan) km 133 (1ª cat., chegada). As abas da classifica do dia rotulam Intermediate Sprint: Roisan - km 53 e os GPM Saint-Barthélémy km 18, Doues km 61, Lin Noir km 82, Verrogne km 92 e Pila (Gressan) km 133. Não se alterou o percurso.",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:10 ao vencedor, 0:06 ao 2º, 0:04 ao 3º e 0:04 ao 9º (HIRT), e “-” nos demais do top 10. O Red Bull KM do dia: DE LA CRUZ 15, HIRT 8, LOPEZ Juan Pedro 5, CICCONE 3, VLASOV 1, DONOVAN -4. O abbuono 0:04 de HIRT, 9º na chegada, coincide com a bonificação de 4 s do 2º lugar do Red Bull KM na escala 6-4-2 já usada nas etapas anteriores; a tabela do Red Bull KM mostra pontos, não segundos.",
+      "Tipo gravado como montanha, já no percurso: categoria d do art. 17.",
+      "Abandonos oficiais da etapa 14: 1 (Withdrawn: 1 no cabeçalho da página da etapa; a aba Stage 14 official withdrawals lista SCARONI Christian, XDS Astana Team, sem distinguir DNF, DNS ou OTL). Partentes: 160, coerente com os 160 classificados da etapa 13. A ordem oficial desta etapa e a GC oficial após a etapa 14 têm 159 corredores (160 − 1).",
+      "Ciclamino após a etapa 14: NARVAEZ 131 (119 + 12 do sprint intermediário de Roisan), MAGNIER 130 (inalterado), MILAN 76, STUYVEN 71 e SILVA Guillermo Thomas 70, inalterados. O sprint intermediário de Roisan do dia: NARVAEZ 12, GAROFOLI 8, ARRIETA 5, DONOVAN 3, DE LA CRUZ 1. Os pontos do dia (CLPUN) fecham com a escala de chegada 15-12-9-7-6-5-4-3-2-1 somada ao intermediário: VINGEGAARD 15, GALL 12, NARVAEZ 12, HINDLEY 9, GAROFOLI 8, PIGANZOLI 7, PELLIZZARI 6, ARENSMAN 5, ARRIETA 5, STORER 4, POELS 3, DONOVAN 3. O nome SILVA aparece como Guillermo SILVA nas tabelas oficiais; manteve-se SILVA Guillermo Thomas, como nas etapas anteriores.",
+      "Azzurra após a etapa 14: VINGEGAARD 161 (111 + 50 na chegada em Pila), VAN DER LEE Jardi Christiaan 77 (no dia: 40 em Saint-Barthélémy, 4 em Doues e 18 em Lin Noir), CICCONE 75 (no dia: 12 em Saint-Barthélémy, 2 em Doues, 40 em Lin Noir e 18 em Verrogne), GALL 72 (48 + 24 em Pila) e SEVILLA 63 (inalterado). RUBIO fica com 53 (27 + 9 + 9 + 8). O arquivo oficial confirma o top 5 161 / 77 / 75 / 72 / 63.",
+      "Bianca após a etapa 14: EULALIO 56:11:07, PELLIZZARI +1:56, PIGANZOLI +3:47, RONDEL +4:32, BELOKI +9:07. A partir da Bianca após a etapa 13, os acréscimos coincidem com o tempo oficial de chegada de cada um: EULALIO 3:55:50, PELLIZZARI 3:54:04, PIGANZOLI 3:54:04, RONDEL 3:55:31, BELOKI 4:00:37 (a coluna oficial escreve 4:0:37). O arquivo oficial confirma os cinco tempos e intervalos.",
+      "Classificação de equipes: o oficial publica o Super Team do dia (TEAM VISMA - LEASE A BIKE 11:42:52; RED BULL - BORA - HANSGROHE +1:57; NETCOMPANY INEOS 13:53). equipes.top5 ficou null, como nas etapas anteriores.",
+      "O PCS, na URL https://www.procyclingstats.com/race/giro-d-italia/2026/stage-14, devolveu HTTP 403 nesta coleta e não foi usado para conferir números. O arquivo extra /workspace/ciclismo/giro2026/2026_b7_etapa_14.json não existe e não entrou no cruzamento.",
+      "O ponto do ataque na subida final diverge entre as notícias oficiais: a italiana diz 4,4 km da vetta, a francesa 4,6 km do sommet e a inglesa fala em 4,5 km de perseguição. O resumo não fixa essa quilometragem."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "3:53:01",
+        "gap": "0:00",
+        "abbuono": "0:10"
+      },
+      {
+        "pos": 2,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "3:53:50",
+        "gap": "0:49",
+        "abbuono": "0:06"
+      },
+      {
+        "pos": 3,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "3:53:59",
+        "gap": "0:58",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 4,
+        "ciclista": "PIGANZOLI Davide",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "3:54:04",
+        "gap": "1:03",
+        "abbuono": null
+      },
+      {
+        "pos": 5,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "3:54:04",
+        "gap": "1:03",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "3:54:24",
+        "gap": "1:23",
+        "abbuono": null
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "3:54:36",
+        "gap": "1:35",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "POELS Wout",
+        "equipe": "Unibet Rose Rockets",
+        "tempo": "3:55:09",
+        "gap": "2:08",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "HIRT Jan",
+        "equipe": "NSN Cycling Team",
+        "tempo": "3:55:09",
+        "gap": "2:08",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 10,
+        "ciclista": "BERNAL Egan",
+        "equipe": "Netcompany INEOS",
+        "tempo": "3:55:09",
+        "gap": "2:08",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "VINGEGAARD Jonas",
+      "equipe": "Team Visma - Lease a Bike",
+      "tempo": "3:53:01"
+    },
+    "mediaKmH": 34.25,
+    "abandonos": 1,
+    "partentes": 160
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "56:08:41",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "56:11:07",
+        "gap": "+2:26"
+      },
+      {
+        "pos": 3,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "56:11:31",
+        "gap": "+2:50"
+      },
+      {
+        "pos": 4,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "56:11:44",
+        "gap": "+3:03"
+      },
+      {
+        "pos": 5,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "56:12:24",
+        "gap": "+3:43"
+      },
+      {
+        "pos": 6,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "56:13:03",
+        "gap": "+4:22"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "56:13:27",
+        "gap": "+4:46"
+      },
+      {
+        "pos": 8,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "56:14:03",
+        "gap": "+5:22"
+      },
+      {
+        "pos": 9,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "56:14:22",
+        "gap": "+5:41"
+      },
+      {
+        "pos": 10,
+        "ciclista": "PIGANZOLI Davide",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "56:14:54",
+        "gap": "+6:13"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "56:08:41",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "56:11:07",
+          "gap": "+2:26"
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "56:11:31",
+          "gap": "+2:50"
+        },
+        {
+          "pos": 4,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "56:11:44",
+          "gap": "+3:03"
+        },
+        {
+          "pos": 5,
+          "ciclista": "HINDLEY Jai",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "56:12:24",
+          "gap": "+3:43"
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 131,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 130,
+          "diff": 1
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 76,
+          "diff": 55
+        },
+        {
+          "pos": 4,
+          "ciclista": "STUYVEN Jasper",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 71,
+          "diff": 60
+        },
+        {
+          "pos": 5,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 70,
+          "diff": 61
+        }
+      ],
+      "lider": "NARVAEZ Jhonatan",
+      "quemVeste": "NARVAEZ Jhonatan",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 161,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "VAN DER LEE Jardi Christiaan",
+          "equipe": "EF Education - EasyPost",
+          "pontos": 77,
+          "diff": 84
+        },
+        {
+          "pos": 3,
+          "ciclista": "CICCONE Giulio",
+          "equipe": "Lidl-Trek",
+          "pontos": 75,
+          "diff": 86
+        },
+        {
+          "pos": 4,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 72,
+          "diff": 89
+        },
+        {
+          "pos": 5,
+          "ciclista": "SEVILLA Diego Pablo",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 63,
+          "diff": 98
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "56:11:07",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "56:13:03",
+          "gap": "+1:56"
+        },
+        {
+          "pos": 3,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "56:14:54",
+          "gap": "+3:47"
+        },
+        {
+          "pos": 4,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "56:15:39",
+          "gap": "+4:32"
+        },
+        {
+          "pos": 5,
+          "ciclista": "BELOKI Markel",
+          "equipe": "EF Education - EasyPost",
+          "tempo": "56:20:14",
+          "gap": "+9:07"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 14, de Aosta a Pila (Gressan), traçado oficial de 133 km e 4.350 m de desnível, etapa de montanha com o sprint intermediário em Roisan e os GPM de Saint-Barthélémy, Doues, Lin Noir, Verrogne e da chegada em Pila, Jonas Vingegaard venceu em solitário na subida final, em 3h53min01s (média oficial 34,246 km/h). Felix Gall foi 2º a 49 s e Jai Hindley, 3º a 58 s. Vingegaard assumiu a Maglia Rosa, com 2min26s sobre Afonso Eulálio, que chegou em 15º a 2min49s; Felix Gall é 3º da geral a 2min50s. Jhonatan Narváez passou a liderar a Ciclamino, um ponto à frente. Jonas Vingegaard lidera também a Azzurra, e Afonso Eulálio segue líder da Bianca.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/news/jonas-vingegaard-vince-tappa-14-del-giro-ditalia-2026/",
+    "https://www.giroditalia.it/fr/news/jonas-vingegaard-voit-enfin-la-vie-en-rose/",
+    "https://www.bbc.co.uk/sport/cycling/articles/c4g9xdj29gzo"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_14",
+  "sintetico": false
+}

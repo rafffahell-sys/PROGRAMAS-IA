@@ -40,19 +40,19 @@ test("página real no hub não pede snapshot e etapa não liberada permanece ocu
   const raizDom = document.getElementById("gv-app");
   await iniciarPagina(raizDom, { fetchFn: fetchLocal(pedidos) });
   const html = raizDom.innerHTML;
-  assert.match(html, /<strong>13<\/strong> de 21 etapas confirmadas/);
+  assert.match(html, /<strong>14<\/strong> de 21 etapas confirmadas/);
   assert.match(html, /147 km|147/);
   assert.equal(html.includes("firestore"), false);
   assert.equal(html.includes("Atleta"), false);
   assert.equal(pedidos.some((url) => /snapshot|firestore|googleapis/i.test(url)), false);
   assert.equal(globalThis.__GV_LEITOR_CARREGADO__, false);
 
-  location.hash = "#/giro/2026/etapa/14";
+  location.hash = "#/giro/2026/etapa/15";
   raizDom.innerHTML = "";
   await iniciarPagina(raizDom, { fetchFn: fetchLocal(pedidos) });
-  assert.match(raizDom.innerHTML, /Etapa 14/);
-  assert.match(raizDom.innerHTML, /133 km/);
-  assert.match(raizDom.innerHTML, /img\/perfis\/giro-2026\/etapa-14\.jpg/);
+  assert.match(raizDom.innerHTML, /Etapa 15/);
+  assert.match(raizDom.innerHTML, /157 km/);
+  assert.match(raizDom.innerHTML, /img\/perfis\/giro-2026\/etapa-15\.jpg/);
   assert.match(raizDom.innerHTML, /Ampliar/);
   assert.equal(raizDom.innerHTML.includes("<polyline"), false);
   assert.equal(raizDom.innerHTML.includes("Perfil altimétrico a publicar"), false);
@@ -231,7 +231,7 @@ test("favoritos pré-largada ficam no hub do giro e fora da etapa", async () => 
   assert.equal(raizDom.innerHTML.includes("vitória"), false);
   assert.equal(raizDom.innerHTML.includes("pódio"), false);
   assert.equal((raizDom.querySelectorAll("#favoritos-prelargada .gv-pos")).length, 0);
-  location.hash = "#/giro/2026/etapa/14";
+  location.hash = "#/giro/2026/etapa/15";
   await iniciarPagina(raizDom, { fetchFn: fetchLocal(pedidos) });
   assert.equal(raizDom.innerHTML.includes("Favoritos pré-largada"), false);
   assert.equal(raizDom.innerHTML.includes("Jonas Vingegaard"), false);
@@ -276,7 +276,7 @@ test("resumo sintético só na etapa liberada e sem html livre", () => {
   assert.equal(liberado.includes("<b>marca</b>"), false);
 });
 
-test("giro real: etapas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 e 13 liberadas pedem o próprio snapshot estático", async () => {
+test("giro real: etapas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 e 14 liberadas pedem o próprio snapshot estático", async () => {
   const raizDom = document.getElementById("gv-app");
   const pedidos = [];
   location.hash = "#/giro/2026/etapa/1";
@@ -436,7 +436,19 @@ test("giro real: etapas 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 e 13 liberadas ped
   assert.equal(pedidos.slice(antes13).some((url) => /firestore|googleapis|firebase/i.test(url)), false);
   assert.equal(globalThis.__GV_LEITOR_CARREGADO__, false);
 
-  for (let n = 14; n <= 21; n += 1) {
+  const antes14 = pedidos.length;
+  location.hash = "#/giro/2026/etapa/14";
+  await iniciarPagina(raizDom, { fetchFn: fetchLocal(pedidos) });
+  const snapshots14 = pedidos.slice(antes14).filter((url) => /snapshots\//.test(url));
+  assert.deepEqual(snapshots14, ["data/grandes-voltas/snapshots/2026_b7/apos-14.json", "data/grandes-voltas/snapshots/2026_b7/apos-13.json"]);
+  assert.match(raizDom.innerHTML, /data-resultados="visiveis"/);
+  assert.match(raizDom.innerHTML, /Depois da etapa 14/);
+  assert.match(raizDom.innerHTML, /Maglia Azzurra/);
+  assert.equal(raizDom.querySelectorAll(".gv-resultados .gv-bloco").length >= 6, true);
+  assert.equal(pedidos.slice(antes14).some((url) => /firestore|googleapis|firebase/i.test(url)), false);
+  assert.equal(globalThis.__GV_LEITOR_CARREGADO__, false);
+
+  for (let n = 15; n <= 21; n += 1) {
     const antes = pedidos.length;
     location.hash = `#/giro/2026/etapa/${n}`;
     await iniciarPagina(raizDom, { fetchFn: fetchLocal(pedidos) });
@@ -469,7 +481,7 @@ test("liberacoes.json, acesso.json e snapshots liberados são pedidos com cache 
     "data/grandes-voltas/snapshots/2026_b7/apos-1.json"
   ]);
   assert.equal(snapshots.every((item) => item.opcoes.cache === "no-store"), true);
-  assert.equal(pedidos.some((item) => /apos-14\.json|firestore|googleapis/i.test(item.url)), false);
+  assert.equal(pedidos.some((item) => /apos-15\.json|firestore|googleapis/i.test(item.url)), false);
 });
 
 test("só existe arquivo de snapshot para etapa liberada", () => {
@@ -489,7 +501,7 @@ test("só existe arquivo de snapshot para etapa liberada", () => {
     const [provaB, nB] = b.split("/");
     return provaA.localeCompare(provaB) || Number(nA) - Number(nB);
   });
-  assert.deepEqual(achados, ["2026_b7/1", "2026_b7/2", "2026_b7/3", "2026_b7/4", "2026_b7/5", "2026_b7/6", "2026_b7/7", "2026_b7/8", "2026_b7/9", "2026_b7/10", "2026_b7/11", "2026_b7/12", "2026_b7/13"]);
+  assert.deepEqual(achados, ["2026_b7/1", "2026_b7/2", "2026_b7/3", "2026_b7/4", "2026_b7/5", "2026_b7/6", "2026_b7/7", "2026_b7/8", "2026_b7/9", "2026_b7/10", "2026_b7/11", "2026_b7/12", "2026_b7/13", "2026_b7/14"]);
 });
 
 
