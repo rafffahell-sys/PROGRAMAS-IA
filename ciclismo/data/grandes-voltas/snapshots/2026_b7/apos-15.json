@@ -1,0 +1,410 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 15,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 15",
+    "urls": [
+      "https://www.giroditalia.it/en/archivio/stage-15-of-the-giro-ditalia-2026-voghera-milano/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/15/",
+      "https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/15/",
+      "https://www.giroditalia.it/news/fredrik-dversnes-vince-tappa-15-del-giro-ditalia-2026/",
+      "https://www.bbc.com/sport/cycling/articles/cn0pwz0lz1qo"
+    ],
+    "coletadoEm": "2026-12-11T21:40:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "O site oficial publica as classificações acumuladas após a etapa 15 no arquivo https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/15/ (abas Maglia Rosa / CLGEN, Ciclamino / CLPUNGEN, Azzurra / CLGPMGEN e Bianca / CLGENGIO). A página de etapa /en/classifiche/di-tappa/15/ traz a ordem de chegada (158 classificados), os pontos do dia (CLPUN), o sprint intermediário de Pavia, o Red Bull KM, a combatividade, a fuga, o Super Team do dia e os ritirati; não há GPM do dia. No cabeçalho de camisa da página de arquivo de gerais, a Rosa (VINGEGAARD), a Ciclamino (MAGNIER) e a Bianca (EULALIO) coincidem com as tabelas; a Azzurra do cabeçalho (CICCONE) não coincide com a tabela da própria página nem com a página oficial da etapa 15 (Azzurra VINGEGAARD). O cabeçalho divergente não foi usado.",
+      "O top 10 da etapa, os abbuoni, o top 10 da GC, o top 5 de cada camisa e o withdrawn 1 saíram do site oficial. A BBC confirma o top 10 da etapa, com os mesmos tempos e intervalos, e o tempo do líder da GC (59:12:56). Na GC da BBC, o 2º aparece a +2min20s e o 10º a +6min18s; o arquivo oficial, a Italpress e a aritmética a partir da etapa 14 dão +2:26 e +6:13. Gravados os intervalos oficiais. A notícia oficial em italiano confirma o tempo do vencedor e o 2º e o 3º no mesmo tempo; no corpo do texto, escreve que o grupo chegou a 7”, enquanto a ordem oficial e a BBC registram +0:57 a partir do 5º. A Italpress escreve o 4º a 5” e o 5º a 7”. Gravado o 0:57 da coluna oficial.",
+      "Aritmética da GC a partir da etapa 14 (tempo após a etapa 14 + tempo oficial da etapa 15 do grupo, 3:04:15 / +0:57, sem abbuono no top 10 da GC). Todo o top 10 da GC chegou nesse grupo. VINGEGAARD 56:08:41 + 3:04:15 = 59:12:56. EULALIO 56:11:07 + 3:04:15 = 59:15:22 (+2:26). GALL 56:11:31 + 3:04:15 = 59:15:46 (+2:50). ARENSMAN 56:11:44 + 3:04:15 = 59:15:59 (+3:03). HINDLEY 56:12:24 + 3:04:15 = 59:16:39 (+3:43). PELLIZZARI 56:13:03 + 3:04:15 = 59:17:18 (+4:22). STORER 56:13:27 + 3:04:15 = 59:17:42 (+4:46). O'CONNOR 56:14:03 + 3:04:15 = 59:18:18 (+5:22). GEE 56:14:22 + 3:04:15 = 59:18:37 (+5:41). PIGANZOLI 56:14:54 + 3:04:15 = 59:19:09 (+6:13). Tudo fecha com o arquivo oficial. Lugares e intervalos de 1 a 10 inalterados em relação à etapa 14.",
+      "Neutralização: a notícia oficial em italiano, a BBC e a Italpress relatam que os tempos para a classificação geral foram tomados na penúltima passagem pelo traguardo, no início do último giro do circuito de Milão, a 16,3 km da chegada. Os tempos oficiais da ordem de chegada já refletem isso, e a aritmética da GC fecha com eles.",
+      "A página oficial da etapa 15 mostra Rosa VINGEGAARD, Ciclamino MAGNIER, Azzurra VINGEGAARD e Bianca EULALIO. Aplicada a mesma convenção do site em apos-14.json: como VINGEGAARD lidera Rosa e Azzurra, quemVeste da Azzurra ficou null e fonteNaoDistingue true. A Bianca é liderada por EULALIO, distinto do líder da Rosa, então quemVeste da Bianca é EULALIO e fonteNaoDistingue false. Na Ciclamino, o líder MAGNIER é distinto do líder da Rosa, então quemVeste = MAGNIER. O arquivo do agente de ciclismo trazia a convenção invertida nessas duas camisas; foi corrigido para a convenção do site.",
+      "Distância: o cabeçalho oficial da página da etapa (157 km), o perfil oficial de altimetria (o eixo termina em 157,0) e a notícia oficial em italiano (157 km) coincidem em 157 km. Gravado 157 km, já publicado no percurso.",
+      "Média: a notícia oficial em italiano escreve “157 km in 3h03’18”, media di 51.063 km/h”. Essa média fecha com 156 km (156 × 3600 / 10.998 s = 51,064 km/h) e não com 157 km (51,391 km/h). Como na etapa 13, mediaKmH gravado 51,06, arredondado da média oficial declarada 51,063, sem recalcular pela distância de 157 km.",
+      "Desnível oficial: 200 m (Altitude Gain 200m no cabeçalho da página da etapa). Igual ao percurso já publicado (desnivelM 200).",
+      "Não há série oficial {xKm, elevM}; pontos do perfil permanecem vazios, como já estava no percurso. A imagem oficial de altimetria já estava publicada (img/perfis/giro-2026/etapa-15.jpg) e não foi substituída. O arquivo de perfil enviado pelo agente de ciclismo tem o mesmo sha256 da imagem oficial (64fd39a2…). O perfil oficial marca o sprint de Pavia no km 49,6 e o Red Bull KM no km 114,8; a aba da classifica do dia rotula Intermediate Sprint: Pavia - km 49. Não se alterou o percurso.",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:16 ao vencedor, 0:08 ao 2º, 0:04 ao 3º e 0:04 ao 4º, todos com o mesmo tempo 3:03:18, e “-” nos demais do top 10. O Red Bull KM do dia: DVERSNES 15, BAIS 8, MAESTRI 5, MAGLI 3, TAROZZI 1. Os totais fecham com a bonificação de chegada 10-6-4 mais a do Red Bull KM 6-4-2. Ninguém do top 10 da GC recebeu abbuono.",
+      "Tipo gravado como plana, já no percurso: categoria a do art. 17. O perfil oficial é inteiramente plano e não há GPM.",
+      "Abandonos oficiais da etapa 15: 1 (Withdrawn: 1 no cabeçalho da página da etapa; a aba oficial de ritirati lista ZANONCELLO Enrico, Bardiani CSF 7 Saber). A RTÉ registra esse corredor como desqualificado; registrado o 1 do oficial, sem distinguir DNF, DNS, OTL ou DSQ. Partentes: 159, coerente com os 159 classificados da etapa 14. A ordem oficial desta etapa e a GC oficial após a etapa 15 têm 158 corredores (159 − 1).",
+      "Ciclamino após a etapa 15: MAGNIER 145 (130 + 15 do dia), NARVAEZ 131 (inalterado), MILAN 78, STUYVEN 71 e SILVA Guillermo Thomas 70. O sprint intermediário de Pavia do dia: MARCELLUSI 12, BAIS 8, DVERSNES 5, MAESTRI 3, MAGNIER 1. Os pontos do dia (CLPUN): DVERSNES 55, MAESTRI 38, MARCELLUSI 37, BAIS 26, MAGNIER 15, GROENEWEGEN 12, ANDRESEN 10, VERNON 8, PENHOET 7, MOZZATO 6. O arquivo oficial confirma o top 5 acumulado 145 / 131 / 78 / 71 / 70. O nome SILVA aparece como Guillermo SILVA nas tabelas oficiais; manteve-se SILVA Guillermo Thomas, como nas etapas anteriores.",
+      "Azzurra após a etapa 15: inalterada, sem GPM no dia. VINGEGAARD 161, VAN DER LEE Jardi Christiaan 77, CICCONE 75, GALL 72, SEVILLA 63. O arquivo oficial confirma o top 5.",
+      "Bianca após a etapa 15: EULALIO 59:15:22, PELLIZZARI +1:56, PIGANZOLI +3:47, RONDEL +4:32, BELOKI +9:07. Ordem e intervalos inalterados em relação à etapa 14. A partir da Bianca após a etapa 14, os cinco tempos acrescem 3:04:15. O arquivo oficial confirma os cinco tempos e intervalos.",
+      "Classificação de equipes: o oficial publica o Super Team do dia (TEAM POLTI VISITMALTA 9:10:51; UNO-X MOBILITY +0:57; BARDIANI CSF 7 SABER +0:57) e, no arquivo de gerais, o Super Team acumulado. equipes.top5 ficou null, como nas etapas anteriores.",
+      "Nomes: o array oficial lista DVERSNES Fredrik; a BBC, a Italpress e textos usam 'Lavik'. Foi gravado DVERSNES Fredrik, na grafia oficial. Grafia oficial GEE Derek (a BBC escreve Gee-West).",
+      "O arquivo do agente de ciclismo (/workspace/ciclismo/giro2026/2026_b7_etapa_15.json) foi usado só como cruzamento extra. Ele coincide com o oficial no top 10 da etapa, no top 10 da GC e nos top 5 das camisas, exceto quemVeste da Azzurra e da Bianca, ajustados à convenção do site, e mediaKmH 51,39, substituído por 51,06, arredondado da média oficial declarada. O arquivo dizia que o oficial não publica a GC acumulada da etapa 15; o arquivo oficial de gerais da etapa 15 publica e foi a referência."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "DVERSNES Fredrik",
+        "equipe": "Uno-X Mobility",
+        "tempo": "3:03:18",
+        "gap": "0:00",
+        "abbuono": "0:16"
+      },
+      {
+        "pos": 2,
+        "ciclista": "MAESTRI Mirco",
+        "equipe": "Team Polti VisitMalta",
+        "tempo": "3:03:18",
+        "gap": "0:00",
+        "abbuono": "0:08"
+      },
+      {
+        "pos": 3,
+        "ciclista": "MARCELLUSI Martin",
+        "equipe": "Bardiani CSF 7 Saber",
+        "tempo": "3:03:18",
+        "gap": "0:00",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 4,
+        "ciclista": "BAIS Mattia",
+        "equipe": "Team Polti VisitMalta",
+        "tempo": "3:03:18",
+        "gap": "0:00",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 5,
+        "ciclista": "MAGNIER Paul",
+        "equipe": "Soudal Quick-Step",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "GROENEWEGEN Dylan",
+        "equipe": "Unibet Rose Rockets",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      },
+      {
+        "pos": 7,
+        "ciclista": "ANDRESEN Tobias Lund",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "VERNON Ethan",
+        "equipe": "NSN Cycling Team",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "PENHOET Paul",
+        "equipe": "Groupama-FDJ United",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      },
+      {
+        "pos": 10,
+        "ciclista": "MOZZATO Luca",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "3:04:15",
+        "gap": "0:57",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "DVERSNES Fredrik",
+      "equipe": "Uno-X Mobility",
+      "tempo": "3:03:18"
+    },
+    "mediaKmH": 51.06,
+    "abandonos": 1,
+    "partentes": 159
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "59:12:56",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "59:15:22",
+        "gap": "+2:26"
+      },
+      {
+        "pos": 3,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "59:15:46",
+        "gap": "+2:50"
+      },
+      {
+        "pos": 4,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "59:15:59",
+        "gap": "+3:03"
+      },
+      {
+        "pos": 5,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "59:16:39",
+        "gap": "+3:43"
+      },
+      {
+        "pos": 6,
+        "ciclista": "PELLIZZARI Giulio",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "59:17:18",
+        "gap": "+4:22"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "59:17:42",
+        "gap": "+4:46"
+      },
+      {
+        "pos": 8,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "59:18:18",
+        "gap": "+5:22"
+      },
+      {
+        "pos": 9,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "59:18:37",
+        "gap": "+5:41"
+      },
+      {
+        "pos": 10,
+        "ciclista": "PIGANZOLI Davide",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "59:19:09",
+        "gap": "+6:13"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "59:12:56",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "59:15:22",
+          "gap": "+2:26"
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "59:15:46",
+          "gap": "+2:50"
+        },
+        {
+          "pos": 4,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "59:15:59",
+          "gap": "+3:03"
+        },
+        {
+          "pos": 5,
+          "ciclista": "HINDLEY Jai",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "59:16:39",
+          "gap": "+3:43"
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 145,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 131,
+          "diff": 14
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 78,
+          "diff": 67
+        },
+        {
+          "pos": 4,
+          "ciclista": "STUYVEN Jasper",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 71,
+          "diff": 74
+        },
+        {
+          "pos": 5,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 70,
+          "diff": 75
+        }
+      ],
+      "lider": "MAGNIER Paul",
+      "quemVeste": "MAGNIER Paul",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 161,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "VAN DER LEE Jardi Christiaan",
+          "equipe": "EF Education - EasyPost",
+          "pontos": 77,
+          "diff": 84
+        },
+        {
+          "pos": 3,
+          "ciclista": "CICCONE Giulio",
+          "equipe": "Lidl-Trek",
+          "pontos": 75,
+          "diff": 86
+        },
+        {
+          "pos": 4,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 72,
+          "diff": 89
+        },
+        {
+          "pos": 5,
+          "ciclista": "SEVILLA Diego Pablo",
+          "equipe": "Team Polti VisitMalta",
+          "pontos": 63,
+          "diff": 98
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "59:15:22",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "59:17:18",
+          "gap": "+1:56"
+        },
+        {
+          "pos": 3,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "59:19:09",
+          "gap": "+3:47"
+        },
+        {
+          "pos": 4,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "59:19:54",
+          "gap": "+4:32"
+        },
+        {
+          "pos": 5,
+          "ciclista": "BELOKI Markel",
+          "equipe": "EF Education - EasyPost",
+          "tempo": "59:24:29",
+          "gap": "+9:07"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 15, de Voghera a Milão, traçado oficial de 157 km e 200 m de desnível, inteiramente plano, com sprint intermediário em Pavia, Red Bull KM no circuito final de 16,3 km e chegada em Milão, a fuga de quatro resistiu e Fredrik Dversnes venceu a volata entre os fugitivos, em 3h03min18s (média oficial 51,063 km/h). Mirco Maestri foi 2º, Martin Marcellusi 3º e Mattia Bais 4º, no mesmo tempo; o pelotão ficou a 57 s. Os tempos para a classificação geral foram tomados na penúltima passagem pelo traguardo, e a ordem da geral não mudou: Jonas Vingegaard segue de Maglia Rosa, com 2min26s sobre Afonso Eulálio. Paul Magnier retomou a Ciclamino. Jonas Vingegaard lidera também a Azzurra, e Afonso Eulálio segue líder da Bianca.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/news/fredrik-dversnes-vince-tappa-15-del-giro-ditalia-2026/",
+    "https://www.giroditalia.it/fr/news/fredrik-dversnes-remporte-la-15e-etape-du-giro-ditalia-2026/",
+    "https://www.bbc.com/sport/cycling/articles/cn0pwz0lz1qo"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_15",
+  "sintetico": false
+}
