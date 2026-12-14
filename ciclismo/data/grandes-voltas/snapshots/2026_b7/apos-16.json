@@ -1,0 +1,411 @@
+{
+  "provaId": "b7",
+  "ano": 2026,
+  "aposEtapa": 16,
+  "imutavel": true,
+  "fonte": {
+    "nome": "Giro d'Italia (site oficial) e fontes cruzadas da etapa 16",
+    "urls": [
+      "https://www.giroditalia.it/en/archivio/stage-16-of-the-giro-ditalia-2026-bellinzona-cari/",
+      "https://www.giroditalia.it/en/classifiche/di-tappa/16/",
+      "https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/16/",
+      "https://www.giroditalia.it/news/jonas-vingegaard-vince-tappa-16-del-giro-ditalia-2026/",
+      "https://www.bbc.co.uk/sport/cycling/articles/cjwppx51dzjo"
+    ],
+    "coletadoEm": "2026-12-13T21:06:00-03:00"
+  },
+  "validacao": {
+    "ok": true,
+    "checagens": [
+      "top10_etapa",
+      "gc10",
+      "camisas_top5"
+    ],
+    "avisos": [
+      "O site oficial publica as classificações acumuladas após a etapa 16 no arquivo https://www.giroditalia.it/archivio-classifiche/generali/tappa/2026/16/ (abas Maglia Rosa / CLGEN, Ciclamino / CLPUNGEN, Azzurra / CLGPMGEN e Bianca / CLGENGIO). A página de etapa /en/classifiche/di-tappa/16/ traz a ordem de chegada (157 classificados), os pontos do dia, os cinco GPM do dia, o sprint intermediário de Ludiano, o Red Bull KM, a combatividade, a fuga, o Super Team do dia, a salita cronometrata de Carì e os ritirati.",
+      "O top 10 da etapa, os abbuoni, o top 10 da GC, o top 5 de cada camisa e o withdrawn 1 saíram do site oficial. A BBC confirma o top 10 da etapa e o top 10 da GC, com os mesmos tempos e intervalos (o intervalo do 4º da GC aparece só como +5mins, compatível com +5:00). A Italpress confirma o top 10 da etapa, o top 10 da GC e o top 3 de cada camisa. A notícia oficial em italiano confirma o tempo do vencedor, a média 38,161 km/h e os intervalos do 2º e do 3º da etapa e da GC.",
+      "Aritmética da GC a partir da etapa 15 (tempo após a etapa 15 + tempo oficial da etapa 16 − abbuono da coluna oficial). VINGEGAARD 59:12:56 + 2:57:40 − 0:10 = 62:10:26. GALL 59:15:46 + 2:58:49 − 0:06 = 62:14:29 (+4:03). ARENSMAN 59:15:59 + 2:58:54 = 62:14:53 (+4:27). HINDLEY 59:16:39 + 2:58:51 − 0:04 = 62:15:26 (+5:00). EULALIO 59:15:22 + 3:00:44 = 62:16:06 (+5:40). GEE 59:18:37 + 2:58:58 = 62:17:35 (+7:09). STORER 59:17:42 + 2:59:58 = 62:17:40 (+7:14). PIGANZOLI 59:19:09 + 2:59:14 = 62:18:23 (+7:57). O'CONNOR 59:18:18 + 3:01:28 = 62:19:46 (+9:20). BERNAL, 12º da GC após a etapa 15 no arquivo oficial de gerais dessa etapa (59:20:26), 59:20:26 + 2:59:44 = 62:20:10 (+9:44). Tudo fecha com o arquivo oficial.",
+      "A página oficial da etapa 16 mostra Rosa VINGEGAARD, Ciclamino MAGNIER, Azzurra VINGEGAARD e Bianca EULALIO. Aplicada a mesma convenção do site em apos-14.json e apos-15.json: como VINGEGAARD lidera Rosa e Azzurra, quemVeste da Azzurra ficou null e fonteNaoDistingue true. A Bianca é liderada por EULALIO, distinto do líder da Rosa, então quemVeste da Bianca é EULALIO e fonteNaoDistingue false. Na Ciclamino, o líder MAGNIER é distinto do líder da Rosa, então quemVeste = MAGNIER. O arquivo do agente de ciclismo trazia a Bianca com quemVeste null; foi ajustado à convenção do site. A notícia oficial em francês escreve que a Azzurra é liderada por VINGEGAARD “mais porté par” CICCONE; a convenção do site foi mantida, sem gravar esse nome em quemVeste.",
+      "Distância: o cabeçalho oficial da página da etapa (113 km), o perfil oficial de altimetria (o eixo termina em 113,0) e a notícia oficial em italiano (113 km) coincidem em 113 km. Gravado 113 km, já publicado no percurso.",
+      "Média: a notícia oficial em italiano escreve “113 km in 2h57’40”, media di 38.161 km/h”. Essa média fecha com 113 km (113 × 3600 / 10.660 s = 38,161 km/h). mediaKmH gravado 38,16, arredondado da média oficial declarada 38,161, como nas etapas 13, 14 e 15. O arquivo do agente de ciclismo gravou 38,161, com três casas.",
+      "Desnível oficial: 3.000 m (Altitude Gain 3000m no cabeçalho da página da etapa). Igual ao percurso já publicado (desnivelM 3000).",
+      "Não há série oficial {xKm, elevM}; pontos do perfil permanecem vazios, como já estava no percurso. A imagem oficial de altimetria já estava publicada (img/perfis/giro-2026/etapa-16.jpg) e não foi substituída. O arquivo de perfil enviado pelo agente de ciclismo tem o mesmo sha256 da imagem oficial (da79920a…). O perfil oficial marca Torre km 32,2 e 54,2 (3ª cat.), Leontica km 43,5 e 65,5 (2ª cat.), sprint de Ludiano km 74,7, Red Bull KM km 100,6 e chegada em alto em Carì km 113,0 (1ª cat.). Não se alterou o percurso.",
+      "Abbuoni: a coluna oficial da ordem de chegada marca 0:10 ao vencedor, 0:06 ao 2º e 0:04 ao 3º, além de 0:06 ao 12º (HARPER), 0:04 ao 26º (RUBIO) e 0:02 ao 58º (MAGLI), e “-” nos demais do top 10. O Red Bull KM do dia: HARPER 15, RUBIO 8, MAGLI 5, LEMMEN 3, STORK 1. Os totais fecham com a bonificação de chegada 10-6-4 mais a do Red Bull KM 6-4-2.",
+      "A ordem oficial escreve alguns tempos sem o zero dos minutos: 3:0:35, 3:0:44 e 3:0:57. Lidos como 3:00:35, 3:00:44 e 3:00:57, coerentes com os intervalos oficiais 02:55, 03:04 e 03:17. Os intervalos oficiais da etapa vêm com zero à esquerda (01:09); gravados sem ele (1:09), como nas etapas anteriores.",
+      "Tipo gravado como montanha, já no percurso. O texto técnico oficial descreve etapa curta de montanha inteiramente na Suíça, com circuito percorrido duas vezes e chegada em alto.",
+      "Abandonos oficiais da etapa 16: 1 (Withdrawn: 1 no cabeçalho da página da etapa; a aba oficial de ritirati lista ACKERMANN Pascal, Team Jayco Alula). O PCS lista esse corredor como DNS; registrado o 1 do oficial, sem distinguir DNF, DNS ou OTL. Partentes: 158, coerente com os 158 classificados da etapa 15. A ordem oficial desta etapa e a GC oficial após a etapa 16 têm 157 corredores (158 − 1).",
+      "Ciclamino após a etapa 16: MAGNIER 145 (inalterado), NARVAEZ 143 (131 + 12 no sprint intermediário de Ludiano), MILAN 78, STUYVEN 71 e SILVA Guillermo Thomas 70, inalterados. O sprint intermediário de Ludiano do dia: NARVAEZ 12, RUBIO 8, HARPER 5, CICCONE 3, ULISSI 1. O arquivo oficial confirma o top 5 145 / 143 / 78 / 71 / 70. O nome SILVA aparece como Guillermo SILVA nas tabelas oficiais; manteve-se SILVA Guillermo Thomas.",
+      "Azzurra após a etapa 16: VINGEGAARD 211 (161 + 50 em Carì), CICCONE 129 (75 + 9 + 18 + 9 + 18 nas duas passagens por Torre e por Leontica), GALL 96 (72 + 24), VAN DER LEE Jardi Christiaan 83 (77 + 6) e RUBIO 77 (53 + 4 + 8 + 4 + 8). O arquivo oficial confirma o top 5 211 / 129 / 96 / 83 / 77.",
+      "Bianca após a etapa 16: EULALIO 62:16:06, PIGANZOLI +2:17, RONDEL +4:23, KULSET +13:43, PELLIZZARI +16:58. KULSET era 7º da Bianca após a etapa 15 no arquivo oficial de gerais dessa etapa (59:27:21); 59:27:21 + 3:02:28 = 62:29:49. O arquivo oficial confirma os cinco tempos e intervalos.",
+      "Classificação de equipes: o oficial publica o Super Team do dia (NETCOMPANY INEOS 9:00:25, escrito 9:0:25; TEAM VISMA - LEASE A BIKE +0:44; DECATHLON CMA CGM TEAM +8:44). equipes.top5 ficou null, como nas etapas anteriores.",
+      "Ponto do ataque na subida final: as notícias oficiais em italiano e inglês dizem pouco mais de 6 km do fim; a francesa diz 6,5 km; a BBC diz cerca de 10 km. O resumo usa a formulação oficial italiana e inglesa.",
+      "A notícia oficial em francês traz dois números que não batem com o oficial: o 4º da etapa a +1’11” (oficial +1:14) e o tempo do líder da GC como 56h08’41” (oficial 62:10:26). Não foram usados.",
+      "O arquivo do agente de ciclismo (/workspace/ciclismo/giro2026/2026_b7_etapa_16.json) foi usado só como cruzamento extra. Ele coincide com o oficial no top 10 da etapa, no top 10 da GC e nos top 5 das camisas, exceto quemVeste da Bianca, ajustado à convenção do site, e mediaKmH 38,161, gravado como 38,16."
+    ]
+  },
+  "etapa": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "2:57:40",
+        "gap": "0:00",
+        "abbuono": "0:10"
+      },
+      {
+        "pos": 2,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "2:58:49",
+        "gap": "1:09",
+        "abbuono": "0:06"
+      },
+      {
+        "pos": 3,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "2:58:51",
+        "gap": "1:11",
+        "abbuono": "0:04"
+      },
+      {
+        "pos": 4,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "2:58:54",
+        "gap": "1:14",
+        "abbuono": null
+      },
+      {
+        "pos": 5,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "2:58:58",
+        "gap": "1:18",
+        "abbuono": null
+      },
+      {
+        "pos": 6,
+        "ciclista": "PIGANZOLI Davide",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "2:59:14",
+        "gap": "1:34",
+        "abbuono": null
+      },
+      {
+        "pos": 7,
+        "ciclista": "BERNAL Egan",
+        "equipe": "Netcompany INEOS",
+        "tempo": "2:59:44",
+        "gap": "2:04",
+        "abbuono": null
+      },
+      {
+        "pos": 8,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "2:59:58",
+        "gap": "2:18",
+        "abbuono": null
+      },
+      {
+        "pos": 9,
+        "ciclista": "RONDEL Mathys",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "3:00:35",
+        "gap": "2:55",
+        "abbuono": null
+      },
+      {
+        "pos": 10,
+        "ciclista": "POELS Wout",
+        "equipe": "Unibet Rose Rockets",
+        "tempo": "3:00:44",
+        "gap": "3:04",
+        "abbuono": null
+      }
+    ],
+    "vencedor": {
+      "ciclista": "VINGEGAARD Jonas",
+      "equipe": "Team Visma - Lease a Bike",
+      "tempo": "2:57:40"
+    },
+    "mediaKmH": 38.16,
+    "abandonos": 1,
+    "partentes": 158
+  },
+  "gc": {
+    "top10": [
+      {
+        "pos": 1,
+        "ciclista": "VINGEGAARD Jonas",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "62:10:26",
+        "gap": "+0:00"
+      },
+      {
+        "pos": 2,
+        "ciclista": "GALL Felix",
+        "equipe": "Decathlon CMA CGM Team",
+        "tempo": "62:14:29",
+        "gap": "+4:03"
+      },
+      {
+        "pos": 3,
+        "ciclista": "ARENSMAN Thymen",
+        "equipe": "Netcompany INEOS",
+        "tempo": "62:14:53",
+        "gap": "+4:27"
+      },
+      {
+        "pos": 4,
+        "ciclista": "HINDLEY Jai",
+        "equipe": "Red Bull - BORA - hansgrohe",
+        "tempo": "62:15:26",
+        "gap": "+5:00"
+      },
+      {
+        "pos": 5,
+        "ciclista": "EULALIO Afonso",
+        "equipe": "Bahrain Victorious",
+        "tempo": "62:16:06",
+        "gap": "+5:40"
+      },
+      {
+        "pos": 6,
+        "ciclista": "GEE Derek",
+        "equipe": "Lidl-Trek",
+        "tempo": "62:17:35",
+        "gap": "+7:09"
+      },
+      {
+        "pos": 7,
+        "ciclista": "STORER Michael",
+        "equipe": "Tudor Pro Cycling Team",
+        "tempo": "62:17:40",
+        "gap": "+7:14"
+      },
+      {
+        "pos": 8,
+        "ciclista": "PIGANZOLI Davide",
+        "equipe": "Team Visma - Lease a Bike",
+        "tempo": "62:18:23",
+        "gap": "+7:57"
+      },
+      {
+        "pos": 9,
+        "ciclista": "O'CONNOR Ben",
+        "equipe": "Team Jayco Alula",
+        "tempo": "62:19:46",
+        "gap": "+9:20"
+      },
+      {
+        "pos": 10,
+        "ciclista": "BERNAL Egan",
+        "equipe": "Netcompany INEOS",
+        "tempo": "62:20:10",
+        "gap": "+9:44"
+      }
+    ]
+  },
+  "camisas": {
+    "gc": {
+      "rotulo": "Maglia Rosa",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "62:10:26",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "tempo": "62:14:29",
+          "gap": "+4:03"
+        },
+        {
+          "pos": 3,
+          "ciclista": "ARENSMAN Thymen",
+          "equipe": "Netcompany INEOS",
+          "tempo": "62:14:53",
+          "gap": "+4:27"
+        },
+        {
+          "pos": 4,
+          "ciclista": "HINDLEY Jai",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "62:15:26",
+          "gap": "+5:00"
+        },
+        {
+          "pos": 5,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "62:16:06",
+          "gap": "+5:40"
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": "VINGEGAARD Jonas",
+      "fonteNaoDistingue": false
+    },
+    "pontos": {
+      "rotulo": "Maglia Ciclamino",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "MAGNIER Paul",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 145,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "NARVAEZ Jhonatan",
+          "equipe": "UAE Team Emirates XRG",
+          "pontos": 143,
+          "diff": 2
+        },
+        {
+          "pos": 3,
+          "ciclista": "MILAN Jonathan",
+          "equipe": "Lidl-Trek",
+          "pontos": 78,
+          "diff": 67
+        },
+        {
+          "pos": 4,
+          "ciclista": "STUYVEN Jasper",
+          "equipe": "Soudal Quick-Step",
+          "pontos": 71,
+          "diff": 74
+        },
+        {
+          "pos": 5,
+          "ciclista": "SILVA Guillermo Thomas",
+          "equipe": "XDS Astana Team",
+          "pontos": 70,
+          "diff": 75
+        }
+      ],
+      "lider": "MAGNIER Paul",
+      "quemVeste": "MAGNIER Paul",
+      "fonteNaoDistingue": false
+    },
+    "montanha": {
+      "rotulo": "Maglia Azzurra",
+      "oficialConfirmado": true,
+      "unidade": "pontos",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "VINGEGAARD Jonas",
+          "equipe": "Team Visma - Lease a Bike",
+          "pontos": 211,
+          "diff": 0
+        },
+        {
+          "pos": 2,
+          "ciclista": "CICCONE Giulio",
+          "equipe": "Lidl-Trek",
+          "pontos": 129,
+          "diff": 82
+        },
+        {
+          "pos": 3,
+          "ciclista": "GALL Felix",
+          "equipe": "Decathlon CMA CGM Team",
+          "pontos": 96,
+          "diff": 115
+        },
+        {
+          "pos": 4,
+          "ciclista": "VAN DER LEE Jardi Christiaan",
+          "equipe": "EF Education - EasyPost",
+          "pontos": 83,
+          "diff": 128
+        },
+        {
+          "pos": 5,
+          "ciclista": "RUBIO Einer",
+          "equipe": "Movistar Team",
+          "pontos": 77,
+          "diff": 134
+        }
+      ],
+      "lider": "VINGEGAARD Jonas",
+      "quemVeste": null,
+      "fonteNaoDistingue": true
+    },
+    "jovem": {
+      "rotulo": "Maglia Bianca",
+      "oficialConfirmado": true,
+      "unidade": "tempo",
+      "regraOficialIdade": "nascidos depois de 1º de janeiro de 2001 (comunicado oficial)",
+      "top5": [
+        {
+          "pos": 1,
+          "ciclista": "EULALIO Afonso",
+          "equipe": "Bahrain Victorious",
+          "tempo": "62:16:06",
+          "gap": "+0:00"
+        },
+        {
+          "pos": 2,
+          "ciclista": "PIGANZOLI Davide",
+          "equipe": "Team Visma - Lease a Bike",
+          "tempo": "62:18:23",
+          "gap": "+2:17"
+        },
+        {
+          "pos": 3,
+          "ciclista": "RONDEL Mathys",
+          "equipe": "Tudor Pro Cycling Team",
+          "tempo": "62:20:29",
+          "gap": "+4:23"
+        },
+        {
+          "pos": 4,
+          "ciclista": "KULSET Johannes",
+          "equipe": "Uno-X Mobility",
+          "tempo": "62:29:49",
+          "gap": "+13:43"
+        },
+        {
+          "pos": 5,
+          "ciclista": "PELLIZZARI Giulio",
+          "equipe": "Red Bull - BORA - hansgrohe",
+          "tempo": "62:33:04",
+          "gap": "+16:58"
+        }
+      ],
+      "lider": "EULALIO Afonso",
+      "quemVeste": "EULALIO Afonso",
+      "fonteNaoDistingue": false
+    }
+  },
+  "equipes": {
+    "top5": null
+  },
+  "resumo": "Na etapa 16, de Bellinzona a Carì, na Suíça, traçado oficial de 113 km e 3.000 m de desnível, etapa curta de montanha com circuito percorrido duas vezes e chegada em alto, a fuga foi alcançada antes da subida final e Jonas Vingegaard atacou a pouco mais de 6 km do fim, vencendo em solitário em 2h57min40s (média oficial 38,161 km/h). Felix Gall foi 2º a 1min09s e Jai Hindley, 3º a 1min11s. Vingegaard ampliou a vantagem na Maglia Rosa, com 4min03s sobre Felix Gall; Thymen Arensman é 3º a 4min27s, e Afonso Eulálio caiu do 2º para o 5º lugar, a 5min40s. Paul Magnier segue líder da Ciclamino, agora com 2 pontos de vantagem. Jonas Vingegaard lidera também a Azzurra, e Afonso Eulálio segue líder da Bianca.",
+  "resumoFontes": [
+    "https://www.giroditalia.it/news/jonas-vingegaard-vince-tappa-16-del-giro-ditalia-2026/",
+    "https://www.giroditalia.it/fr/news/jonas-vingegaard-cest-carre-a-cari/",
+    "https://www.bbc.co.uk/sport/cycling/articles/cjwppx51dzjo"
+  ],
+  "pontuacao": {
+    "modo": "copia_oficial",
+    "recalculada": false,
+    "regrasDaEdicaoConfirmadas": true
+  },
+  "idempotencyKey": "2026_b7_etapa_16",
+  "sintetico": false
+}
